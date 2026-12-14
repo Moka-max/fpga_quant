@@ -1,0 +1,93 @@
+{
+  "source_parquet": "fpga_quant_project\\sim\\fpga_features_nifty_20261126.parquet",
+  "seq_len": 128,
+  "horizon_steps": 5,
+  "neutral_threshold": 5e-06,
+  "purge_steps": 5,
+  "audit": {
+    "total_rows": 22929,
+    "valid_feature_rows": 22929,
+    "invalid_cycles": 0,
+    "crossed_or_locked_rows": 0,
+    "zero_volume_rows": 0,
+    "is_monotonic_time": true,
+    "duplicate_timestamps": 5894,
+    "t_min_ns": 1795664930000000000,
+    "t_max_ns": 1795687204000000000,
+    "per_feature_invalid_counts": {
+      "obi": 0,
+      "wobi": 0,
+      "mid_price": 0,
+      "spread": 0,
+      "microprice": 0,
+      "momentum": 5
+    },
+    "feature_stats": {
+      "obi": {
+        "count": 22929,
+        "mean": -0.10343783638678945,
+        "std": 0.3960004265672984,
+        "min": -0.9618377685546875,
+        "max": 0.9508209228515625
+      },
+      "wobi": {
+        "count": 22929,
+        "mean": -0.10834187636524537,
+        "std": 0.41664511412756955,
+        "min": -0.9752044677734375,
+        "max": 0.952850341796875
+      },
+      "mid_price": {
+        "count": 22929,
+        "mean": 25989.966642679574,
+        "std": 57.66787690698749,
+        "min": 25834.45,
+        "max": 26090.25
+      },
+      "spread": {
+        "count": 22929,
+        "mean": 5.813419686859436,
+        "std": 3.4783000553298256,
+        "min": 0.1,
+        "max": 16.7
+      },
+      "microprice": {
+        "count": 22929,
+        "mean": 25989.73452047625,
+        "std": 57.48100468769095,
+        "min": 25834.5,
+        "max": 26089.67
+      },
+      "momentum": {
+        "count": 22924,
+        "mean": 0.014059500959692887,
+        "std": 2.7342095444821624,
+        "min": -16.3,
+        "max": 15.25
+      }
+    }
+  },
+  "splits": {
+    "train_sequences": 15918,
+    "val_sequences": 3307,
+    "test_sequences": 3298,
+    "train_class_balance": {
+      "DOWN": 6805,
+      "NEUTRAL": 2010,
+      "UP": 7103
+    },
+    "val_class_balance": {
+      "DOWN": 1451,
+      "NEUTRAL": 402,
+      "UP": 1454
+    },
+    "test_class_balance": {
+      "DOWN": 1304,
+      "NEUTRAL": 670,
+      "UP": 1324
+    },
+    "purge_gap_tr_va": 138,
+    "purge_gap_va_te": 138
+  },
+  "npz_path": "C:\\Users\\Mokau\\Desktop\\quant\\fpga_quant_project\\sim\\ssm_datasets\\ssm_dataset_L128_H5.npz"
+}

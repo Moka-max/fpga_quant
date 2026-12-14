@@ -1,0 +1,30 @@
+{
+  "classical_ssm_bs1": {
+    "device": "cpu",
+    "num_threads": 1,
+    "batch_size": 1,
+    "seq_len": 32,
+    "warmup_iters": 50,
+    "timed_iters": 500,
+    "total_params": 564,
+    "memory_kb": 2.203125,
+    "median_us": 1318.9999999667634,
+    "mean_us": 1357.0549999858486,
+    "p95_us": 2120.65500013523,
+    "p99_us": 2641.1550001830615
+  },
+  "adaptive_ssm_bs1": {
+    "device": "cpu",
+    "num_threads": 1,
+    "batch_size": 1,
+    "seq_len": 32,
+    "warmup_iters": 50,
+    "timed_iters": 500,
+    "total_params": 2740,
+    "memory_kb": 10.703125,
+    "median_us": 4409.750000377244,
+    "mean_us": 4652.936800001044,
+    "p95_us": 6963.119999954865,
+    "p99_us": 8617.145000407618
+  }
+}

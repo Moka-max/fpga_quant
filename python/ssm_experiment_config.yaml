@@ -1,0 +1,20 @@
+# Phase 4C: Classical Linear State Space Model Experiment Configuration
+# NOTE: Datasets used here are synthetic validation order-book streams (NIFTY_TEST).
+# Results validate pipeline mechanics, NOT real-market predictability.
+
+seed: 42
+horizon_steps: 5
+neutral_threshold: 5.0e-6 # 0.05 bps
+target_scale: 10000.0 # Scale returns to basis points (bps) for training stability
+
+sequence_lengths: [32, 64, 128]
+state_dims: [8, 16, 32]
+
+training:
+  epochs: 25
+  batch_size: 256
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  cls_loss_weight: 0.25 # Joint regression MSE + 0.25 * CrossEntropy
+  patience: 6

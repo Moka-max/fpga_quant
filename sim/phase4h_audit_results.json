@@ -1,0 +1,66 @@
+{
+  "reconciliation": {
+    "2026-12-02": {
+      "session_mean_spread_bps": 1.8522774178496964,
+      "phase4f_greedy_trades": 806,
+      "phase4f_greedy_mid_gross_bps": 0.2584048691231485,
+      "fixed_grid_trades": 449,
+      "fixed_grid_mid_gross_bps": 0.2754469518236209,
+      "fixed_grid_spread_cost_bps": 1.3505089392952097,
+      "fixed_grid_mkt_gross_bps": -1.0750674630119572,
+      "identity_residual_bps": 5.4755403684492165e-06,
+      "phase4g_a_market_rt": 450,
+      "phase4g_a_market_gross_bps": -1.0766511042572733
+    },
+    "2026-12-04": {
+      "session_mean_spread_bps": 2.3725746738341353,
+      "phase4f_greedy_trades": 422,
+      "phase4f_greedy_mid_gross_bps": 0.543942109254565,
+      "fixed_grid_trades": 227,
+      "fixed_grid_mid_gross_bps": 0.45642869941765324,
+      "fixed_grid_spread_cost_bps": 1.9321461426965583,
+      "fixed_grid_mkt_gross_bps": -1.475648264344667,
+      "identity_residual_bps": 6.917893423818988e-05,
+      "phase4g_a_market_rt": 227,
+      "phase4g_a_market_gross_bps": -1.475648264344667
+    },
+    "2026-12-08": {
+      "session_mean_spread_bps": 1.6791409712175849,
+      "phase4f_greedy_trades": 298,
+      "phase4f_greedy_mid_gross_bps": 0.32574888175460204,
+      "fixed_grid_trades": 174,
+      "fixed_grid_mid_gross_bps": 0.3140615248829865,
+      "fixed_grid_spread_cost_bps": 1.3098416229378298,
+      "fixed_grid_mkt_gross_bps": -0.9957776271259862,
+      "identity_residual_bps": 2.4709288570790022e-06,
+      "phase4g_a_market_rt": 174,
+      "phase4g_a_market_gross_bps": -0.9957776271259862
+    }
+  },
+  "banknifty_audit": {
+    "2026-12-02": {
+      "rows": 19754,
+      "mean_mid": 63741.17003138605,
+      "mean_spread_bps": 2.930101720073601,
+      "median_spread_bps": 2.788390911914119,
+      "mean_l1_bid_qty": 101.3703553710641,
+      "mean_l1_ask_qty": 88.66811784954946
+    },
+    "2026-12-04": {
+      "rows": 11800,
+      "mean_mid": 64398.498745762714,
+      "mean_spread_bps": 2.8287961187053687,
+      "median_spread_bps": 2.760070769455462,
+      "mean_l1_bid_qty": 83.90847457627119,
+      "mean_l1_ask_qty": 108.55677966101695
+    },
+    "2026-12-08": {
+      "rows": 8380,
+      "mean_mid": 64595.78287589499,
+      "mean_spread_bps": 2.2956235495539725,
+      "median_spread_bps": 1.982541246151533,
+      "mean_l1_bid_qty": 93.1145584725537,
+      "mean_l1_ask_qty": 105.5871121718377
+    }
+  }
+}

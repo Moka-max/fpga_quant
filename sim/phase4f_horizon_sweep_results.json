@@ -1,0 +1,4059 @@
+{
+  "horizons": [
+    5,
+    15,
+    30,
+    60,
+    90,
+    120,
+    180
+  ],
+  "results": {
+    "H5": {
+      "n_obs": 36924,
+      "oos_ic": {
+        "ridge": 0.0967002653850392,
+        "classical": 0.13782996759526991,
+        "adaptive": 0.20211513940114323
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 69,
+              "turnover_pct": 0.9343516412089697,
+              "avg_net_bps": 0.1250185665576861,
+              "total_net_bps": 8.62628109248034,
+              "win_rate": 0.5507246376811594,
+              "profit_factor": 1.342929893758535,
+              "max_dd_bps": -7.628540142174147,
+              "sharpe": 0.8832227385827629,
+              "sortino": 1.2668659411335947
+            },
+            "classical": {
+              "trades": 702,
+              "turnover_pct": 9.506012349691257,
+              "avg_net_bps": 0.23374337688014435,
+              "total_net_bps": 164.08785056986133,
+              "win_rate": 0.6068376068376068,
+              "profit_factor": 2.063019857314766,
+              "max_dd_bps": -7.509612537098036,
+              "sharpe": 6.690117179074027,
+              "sortino": 9.225455123357591
+            },
+            "adaptive": {
+              "trades": 1526,
+              "turnover_pct": 20.66406673166504,
+              "avg_net_bps": 0.35051838884767733,
+              "total_net_bps": 534.8910613815556,
+              "win_rate": 0.608781127129751,
+              "profit_factor": 3.102475916150224,
+              "max_dd_bps": -6.297158179743461,
+              "sharpe": 14.863789485069288,
+              "sortino": 23.16675824321918
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 69,
+              "turnover_pct": 0.9343516412089697,
+              "avg_net_bps": -2.0649814334423136,
+              "total_net_bps": -142.48371890751963,
+              "win_rate": 0.043478260869565216,
+              "profit_factor": 0.010683775796466344,
+              "max_dd_bps": -142.48371890751963,
+              "sharpe": -14.588541582149107,
+              "sortino": -16.22080562062697
+            },
+            "classical": {
+              "trades": 702,
+              "turnover_pct": 9.506012349691257,
+              "avg_net_bps": -1.9562566231198555,
+              "total_net_bps": -1373.2921494301386,
+              "win_rate": 0.027065527065527065,
+              "profit_factor": 0.008115044663729353,
+              "max_dd_bps": -1373.29214943014,
+              "sharpe": -55.99125937040929,
+              "sortino": -62.63018467235656
+            },
+            "adaptive": {
+              "trades": 1526,
+              "turnover_pct": 20.66406673166504,
+              "avg_net_bps": -1.8394816111523227,
+              "total_net_bps": -2807.0489386184445,
+              "win_rate": 0.03604193971166448,
+              "profit_factor": 0.01173629120158703,
+              "max_dd_bps": -2807.048938618452,
+              "sharpe": -78.00351793156823,
+              "sortino": -89.9812393068798
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 69,
+              "turnover_pct": 0.9343516412089697,
+              "avg_net_bps": -5.546981433442314,
+              "total_net_bps": -382.74171890751967,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -382.74171890751956,
+              "sharpe": -39.18794037885613,
+              "sortino": -39.18794037885613
+            },
+            "classical": {
+              "trades": 702,
+              "turnover_pct": 9.506012349691257,
+              "avg_net_bps": -5.438256623119855,
+              "total_net_bps": -3817.6561494301386,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -3817.656149430141,
+              "sharpe": -155.65178592077496,
+              "sortino": -155.65178592077496
+            },
+            "adaptive": {
+              "trades": 1526,
+              "turnover_pct": 20.66406673166504,
+              "avg_net_bps": -5.321481611152322,
+              "total_net_bps": -8120.580938618443,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -8120.580938618415,
+              "sharpe": -225.65829620770148,
+              "sortino": -225.65829620770148
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 69,
+              "turnover_pct": 0.9343516412089697,
+              "avg_net_bps": -9.874981433442315,
+              "total_net_bps": -681.3737189075198,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -681.3737189075198,
+              "sharpe": -69.76410292685958,
+              "sortino": -69.76410292685958
+            },
+            "classical": {
+              "trades": 702,
+              "turnover_pct": 9.506012349691257,
+              "avg_net_bps": -9.766256623119856,
+              "total_net_bps": -6855.912149430139,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -6855.912149430141,
+              "sharpe": -279.52621409710554,
+              "sortino": -279.52621409710554
+            },
+            "adaptive": {
+              "trades": 1526,
+              "turnover_pct": 20.66406673166504,
+              "avg_net_bps": -9.649481611152321,
+              "total_net_bps": -14725.108938618443,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -14725.108938618443,
+              "sharpe": -409.1878425543714,
+              "sortino": -409.1878425543714
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 14,
+              "turnover_pct": 0.18957859386848663,
+              "avg_net_bps": 0.3138375526674988,
+              "total_net_bps": 4.393725737344983,
+              "win_rate": 0.6428571428571429,
+              "profit_factor": 1.9470626495249521,
+              "max_dd_bps": -2.957336542078596,
+              "sharpe": 0.9879521622769301,
+              "sortino": 2.1858105558022
+            },
+            "adaptive": {
+              "trades": 254,
+              "turnover_pct": 3.4394973458996856,
+              "avg_net_bps": 0.7950889469631439,
+              "total_net_bps": 201.95259252863855,
+              "win_rate": 0.6968503937007874,
+              "profit_factor": 7.078179163930218,
+              "max_dd_bps": -2.8573717138970736,
+              "sharpe": 10.876776890568886,
+              "sortino": 24.27358097826705
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 14,
+              "turnover_pct": 0.18957859386848663,
+              "avg_net_bps": -1.8761624473325011,
+              "total_net_bps": -26.266274262655017,
+              "win_rate": 0.07142857142857142,
+              "profit_factor": 0.006483287409757324,
+              "max_dd_bps": -26.266274262655017,
+              "sharpe": -5.906108847938633,
+              "sortino": -6.53413918692541
+            },
+            "adaptive": {
+              "trades": 254,
+              "turnover_pct": 3.4394973458996856,
+              "avg_net_bps": -1.394911053036856,
+              "total_net_bps": -354.30740747136144,
+              "win_rate": 0.12598425196850394,
+              "profit_factor": 0.05200660402611562,
+              "max_dd_bps": -354.3074074713611,
+              "sharpe": -19.082313197813434,
+              "sortino": -24.368934907365706
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 14,
+              "turnover_pct": 0.18957859386848663,
+              "avg_net_bps": -5.358162447332502,
+              "total_net_bps": -75.01427426265502,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -75.01427426265502,
+              "sharpe": -16.867351056874977,
+              "sortino": -16.867351056874977
+            },
+            "adaptive": {
+              "trades": 254,
+              "turnover_pct": 3.4394973458996856,
+              "avg_net_bps": -4.876911053036856,
+              "total_net_bps": -1238.7354074713612,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1238.735407471361,
+              "sharpe": -66.71589844336012,
+              "sortino": -66.71589844336012
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 14,
+              "turnover_pct": 0.18957859386848663,
+              "avg_net_bps": -9.686162447332501,
+              "total_net_bps": -135.606274262655,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -135.606274262655,
+              "sharpe": -30.491778477976787,
+              "sortino": -30.491778477976787
+            },
+            "adaptive": {
+              "trades": 254,
+              "turnover_pct": 3.4394973458996856,
+              "avg_net_bps": -9.204911053036856,
+              "total_net_bps": -2338.0474074713616,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -2338.047407471361,
+              "sharpe": -125.92272122989834,
+              "sortino": -125.92272122989834
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 94,
+              "turnover_pct": 1.2728848445455532,
+              "avg_net_bps": 1.0925823758765885,
+              "total_net_bps": 102.70274333239931,
+              "win_rate": 0.7446808510638298,
+              "profit_factor": 13.697284327456293,
+              "max_dd_bps": -1.301325504600694,
+              "sharpe": 9.1292096874044,
+              "sortino": 27.858970982265546
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 94,
+              "turnover_pct": 1.2728848445455532,
+              "avg_net_bps": -1.0974176241234113,
+              "total_net_bps": -103.15725666760066,
+              "win_rate": 0.19148936170212766,
+              "profit_factor": 0.08427826096538858,
+              "max_dd_bps": -103.1572566676007,
+              "sharpe": -9.169611213285215,
+              "sortino": -11.622577935305621
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 94,
+              "turnover_pct": 1.2728848445455532,
+              "avg_net_bps": -4.579417624123412,
+              "total_net_bps": -430.4652566676007,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -430.46525666760067,
+              "sharpe": -38.2639008827835,
+              "sortino": -38.2639008827835
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 94,
+              "turnover_pct": 1.2728848445455532,
+              "avg_net_bps": -8.907417624123413,
+              "total_net_bps": -837.2972566676008,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -837.2972566676011,
+              "sharpe": -74.42705013309616,
+              "sortino": -74.42705013309616
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 20,
+              "turnover_pct": 0.27082656266926664,
+              "avg_net_bps": 1.3148824429179657,
+              "total_net_bps": 26.297648858359313,
+              "win_rate": 0.8,
+              "profit_factor": 11.911783437627513,
+              "max_dd_bps": -1.8854428263754186,
+              "sharpe": 4.459823300506288,
+              "sortino": 6.2476909673386105
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 20,
+              "turnover_pct": 0.27082656266926664,
+              "avg_net_bps": -0.8751175570820342,
+              "total_net_bps": -17.502351141640684,
+              "win_rate": 0.2,
+              "profit_factor": 0.13723502284533265,
+              "max_dd_bps": -17.502351141640684,
+              "sharpe": -2.9682270782286917,
+              "sortino": -3.422494297503698
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 20,
+              "turnover_pct": 0.27082656266926664,
+              "avg_net_bps": -4.357117557082034,
+              "total_net_bps": -87.14235114164069,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -87.14235114164069,
+              "sharpe": -14.778488000034717,
+              "sortino": -14.778488000034717
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 20,
+              "turnover_pct": 0.27082656266926664,
+              "avg_net_bps": -8.685117557082034,
+              "total_net_bps": -173.7023511416407,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -173.7023511416407,
+              "sharpe": -29.45821495855754,
+              "sortino": -29.45821495855754
+            }
+          }
+        }
+      }
+    },
+    "H15": {
+      "n_obs": 36894,
+      "oos_ic": {
+        "ridge": 0.04222490382881854,
+        "classical": 0.10238052946126486,
+        "adaptive": 0.15063246489612386
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 187,
+              "turnover_pct": 7.602862254025045,
+              "avg_net_bps": 0.11304740771778644,
+              "total_net_bps": 21.139865243226065,
+              "win_rate": 0.49732620320855614,
+              "profit_factor": 1.2346940568156533,
+              "max_dd_bps": -16.572536510016633,
+              "sharpe": 1.070183636736957,
+              "sortino": 2.063270108007094
+            },
+            "classical": {
+              "trades": 1040,
+              "turnover_pct": 42.28329809725159,
+              "avg_net_bps": 0.2575232264249622,
+              "total_net_bps": 267.8241554819607,
+              "win_rate": 0.575,
+              "profit_factor": 1.6246746979699107,
+              "max_dd_bps": -17.13624300328067,
+              "sharpe": 5.631274739245996,
+              "sortino": 9.037830739819094
+            },
+            "adaptive": {
+              "trades": 1579,
+              "turnover_pct": 64.19743047650024,
+              "avg_net_bps": 0.2897142425100307,
+              "total_net_bps": 457.4587889233385,
+              "win_rate": 0.5807473084230526,
+              "profit_factor": 1.7410398519269177,
+              "max_dd_bps": -12.467372075510553,
+              "sharpe": 8.011216182695415,
+              "sortino": 12.752391843248645
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 187,
+              "turnover_pct": 7.602862254025045,
+              "avg_net_bps": -2.0769525922822134,
+              "total_net_bps": -388.39013475677393,
+              "win_rate": 0.053475935828877004,
+              "profit_factor": 0.029719248715948693,
+              "max_dd_bps": -388.3901347567739,
+              "sharpe": -19.661845622216024,
+              "sortino": -23.954139662167233
+            },
+            "classical": {
+              "trades": 1040,
+              "turnover_pct": 42.28329809725159,
+              "avg_net_bps": -1.9324767735750377,
+              "total_net_bps": -2009.775844518039,
+              "win_rate": 0.07788461538461539,
+              "profit_factor": 0.04196237377253605,
+              "max_dd_bps": -2009.7758445180398,
+              "sharpe": -42.25757726899103,
+              "sortino": -52.74899381953007
+            },
+            "adaptive": {
+              "trades": 1579,
+              "turnover_pct": 64.19743047650024,
+              "avg_net_bps": -1.9002857574899692,
+              "total_net_bps": -3000.5512110766613,
+              "win_rate": 0.08613046231792273,
+              "profit_factor": 0.04259308541561793,
+              "max_dd_bps": -3000.5512110766604,
+              "sharpe": -52.54695067889931,
+              "sortino": -65.63687781591504
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 187,
+              "turnover_pct": 7.602862254025045,
+              "avg_net_bps": -5.558952592282214,
+              "total_net_bps": -1039.524134756774,
+              "win_rate": 0.0053475935828877,
+              "profit_factor": 0.0024623007228382144,
+              "max_dd_bps": -1039.5241347567742,
+              "sharpe": -52.62482547594858,
+              "sortino": -57.64261551210209
+            },
+            "classical": {
+              "trades": 1040,
+              "turnover_pct": 42.28329809725159,
+              "avg_net_bps": -5.414476773575037,
+              "total_net_bps": -5631.055844518039,
+              "win_rate": 0.0038461538461538464,
+              "profit_factor": 0.001295896700366856,
+              "max_dd_bps": -5631.055844518032,
+              "sharpe": -118.39866525651676,
+              "sortino": -124.1938280717433
+            },
+            "adaptive": {
+              "trades": 1579,
+              "turnover_pct": 64.19743047650024,
+              "avg_net_bps": -5.382285757489969,
+              "total_net_bps": -8498.62921107666,
+              "win_rate": 0.0018999366687777073,
+              "profit_factor": 0.00029672005567735296,
+              "max_dd_bps": -8498.629211076666,
+              "sharpe": -148.8316707757362,
+              "sortino": -151.43652541410526
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 187,
+              "turnover_pct": 7.602862254025045,
+              "avg_net_bps": -9.886952592282213,
+              "total_net_bps": -1848.860134756774,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1848.8601347567733,
+              "sharpe": -93.59661663245475,
+              "sortino": -93.59661663245475
+            },
+            "classical": {
+              "trades": 1040,
+              "turnover_pct": 42.28329809725159,
+              "avg_net_bps": -9.742476773575037,
+              "total_net_bps": -10132.175844518039,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -10132.175844518055,
+              "sharpe": -213.03928237599152,
+              "sortino": -213.03928237599152
+            },
+            "adaptive": {
+              "trades": 1579,
+              "turnover_pct": 64.19743047650024,
+              "avg_net_bps": -9.71028575748997,
+              "total_net_bps": -15332.541211076663,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -15332.541211076681,
+              "sharpe": -268.5100936876002,
+              "sortino": -268.5100936876002
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 117,
+              "turnover_pct": 4.7568710359408035,
+              "avg_net_bps": 0.5754577776516874,
+              "total_net_bps": 67.32855998524742,
+              "win_rate": 0.6324786324786325,
+              "profit_factor": 2.588093879825195,
+              "max_dd_bps": -5.7050163077226586,
+              "sharpe": 3.723343147107486,
+              "sortino": 7.107581419611725
+            },
+            "adaptive": {
+              "trades": 415,
+              "turnover_pct": 16.872662221499432,
+              "avg_net_bps": 0.6752636544054547,
+              "total_net_bps": 280.2344165782637,
+              "win_rate": 0.708433734939759,
+              "profit_factor": 3.6359449341003645,
+              "max_dd_bps": -7.963083617538473,
+              "sharpe": 9.700334269608966,
+              "sortino": 18.298562714151124
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 117,
+              "turnover_pct": 4.7568710359408035,
+              "avg_net_bps": -1.6145422223483124,
+              "total_net_bps": -188.90144001475255,
+              "win_rate": 0.13675213675213677,
+              "profit_factor": 0.08967592542657164,
+              "max_dd_bps": -188.9259868679595,
+              "sharpe": -10.446456634625438,
+              "sortino": -14.37858966253079
+            },
+            "adaptive": {
+              "trades": 415,
+              "turnover_pct": 16.872662221499432,
+              "avg_net_bps": -1.5147363455945455,
+              "total_net_bps": -628.6155834217363,
+              "win_rate": 0.11566265060240964,
+              "profit_factor": 0.07335068018441444,
+              "max_dd_bps": -628.6155834217369,
+              "sharpe": -21.759573148550505,
+              "sortino": -28.5180439913204
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 117,
+              "turnover_pct": 4.7568710359408035,
+              "avg_net_bps": -5.096542222348313,
+              "total_net_bps": -596.2954400147526,
+              "win_rate": 0.008547008547008548,
+              "profit_factor": 0.004284696311250076,
+              "max_dd_bps": -596.2954400147527,
+              "sharpe": -32.97579126475971,
+              "sortino": -36.31749252651124
+            },
+            "adaptive": {
+              "trades": 415,
+              "turnover_pct": 16.872662221499432,
+              "avg_net_bps": -4.996736345594545,
+              "total_net_bps": -2073.6455834217363,
+              "win_rate": 0.004819277108433735,
+              "profit_factor": 0.00132453016628835,
+              "max_dd_bps": -2073.6455834217363,
+              "sharpe": -71.77938941797117,
+              "sortino": -75.39801138753124
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 117,
+              "turnover_pct": 4.7568710359408035,
+              "avg_net_bps": -9.424542222348311,
+              "total_net_bps": -1102.6714400147523,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1102.6714400147528,
+              "sharpe": -60.97893896126204,
+              "sortino": -60.97893896126204
+            },
+            "adaptive": {
+              "trades": 415,
+              "turnover_pct": 16.872662221499432,
+              "avg_net_bps": -9.324736345594546,
+              "total_net_bps": -3869.7655834217367,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -3869.7655834217358,
+              "sharpe": -133.95221101879045,
+              "sortino": -133.95221101879045
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 2,
+              "turnover_pct": 0.0813140348024069,
+              "avg_net_bps": 2.080233587421765,
+              "total_net_bps": 4.16046717484353,
+              "win_rate": 0.5,
+              "profit_factor": 2.020354574630306,
+              "max_dd_bps": -4.077471967380501,
+              "sharpe": 0.337826089427,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 57,
+              "turnover_pct": 2.3174499918685965,
+              "avg_net_bps": 0.8671492065167201,
+              "total_net_bps": 49.427504771453044,
+              "win_rate": 0.7017543859649122,
+              "profit_factor": 4.48386134800466,
+              "max_dd_bps": -3.961059575323546,
+              "sharpe": 3.658164405920232,
+              "sortino": 6.748561431125494
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 2,
+              "turnover_pct": 0.0813140348024069,
+              "avg_net_bps": -0.10976641257823516,
+              "total_net_bps": -0.21953282515647032,
+              "win_rate": 0.5,
+              "profit_factor": 0.9649726674009801,
+              "max_dd_bps": -6.2674719673805015,
+              "sharpe": -0.017825862506957748,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 57,
+              "turnover_pct": 2.3174499918685965,
+              "avg_net_bps": -1.3228507934832798,
+              "total_net_bps": -75.40249522854695,
+              "win_rate": 0.15789473684210525,
+              "profit_factor": 0.16907750624341716,
+              "max_dd_bps": -75.40249522854697,
+              "sharpe": -5.580591725964477,
+              "sortino": -9.235273112843739
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 2,
+              "turnover_pct": 0.0813140348024069,
+              "avg_net_bps": -3.591766412578235,
+              "total_net_bps": -7.18353282515647,
+              "win_rate": 0.5,
+              "profit_factor": 0.2631874988521507,
+              "max_dd_bps": -9.7494719673805,
+              "sharpe": -0.5832962262667937,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 57,
+              "turnover_pct": 2.3174499918685965,
+              "avg_net_bps": -4.80485079348328,
+              "total_net_bps": -273.87649522854696,
+              "win_rate": 0.03508771929824561,
+              "profit_factor": 0.009942093363323764,
+              "max_dd_bps": -273.87649522854684,
+              "sharpe": -20.269792114650578,
+              "sortino": -26.637444715847153
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 2,
+              "turnover_pct": 0.0813140348024069,
+              "avg_net_bps": -7.919766412578235,
+              "total_net_bps": -15.83953282515647,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -15.83953282515647,
+              "sharpe": -1.2861554262531725,
+              "sortino": -1.2861554262531725
+            },
+            "adaptive": {
+              "trades": 57,
+              "turnover_pct": 2.3174499918685965,
+              "avg_net_bps": -9.132850793483282,
+              "total_net_bps": -520.572495228547,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -520.5724952285472,
+              "sharpe": -38.527936652914065,
+              "sortino": -38.527936652914065
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 1,
+              "turnover_pct": 0.04065701740120345,
+              "avg_net_bps": -5.468895892801465,
+              "total_net_bps": -5.468895892801465,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -5.468895892801465,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 5,
+              "turnover_pct": 0.20328508700601725,
+              "avg_net_bps": 1.8961683032316277,
+              "total_net_bps": 9.480841516158138,
+              "win_rate": 0.8,
+              "profit_factor": 17.534524398569687,
+              "max_dd_bps": -0.5733966872962055,
+              "sharpe": 1.359072118392982,
+              "sortino": 0.0
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 1,
+              "turnover_pct": 0.04065701740120345,
+              "avg_net_bps": -7.658895892801464,
+              "total_net_bps": -7.658895892801464,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -7.658895892801464,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 5,
+              "turnover_pct": 0.20328508700601725,
+              "avg_net_bps": -0.2938316967683721,
+              "total_net_bps": -1.4691584838418605,
+              "win_rate": 0.2,
+              "profit_factor": 0.7733959029892932,
+              "max_dd_bps": -6.48337123301193,
+              "sharpe": -0.21060285940726137,
+              "sortino": -0.5906544289414409
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 1,
+              "turnover_pct": 0.04065701740120345,
+              "avg_net_bps": -11.140895892801463,
+              "total_net_bps": -11.140895892801463,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -11.140895892801463,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 5,
+              "turnover_pct": 0.20328508700601725,
+              "avg_net_bps": -3.775831696768372,
+              "total_net_bps": -18.87915848384186,
+              "win_rate": 0.2,
+              "profit_factor": 0.07506662495520998,
+              "max_dd_bps": -20.411371233011927,
+              "sharpe": -2.7063143994531282,
+              "sortino": -7.590099159355815
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 1,
+              "turnover_pct": 0.04065701740120345,
+              "avg_net_bps": -15.468895892801465,
+              "total_net_bps": -15.468895892801465,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -15.468895892801465,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "adaptive": {
+              "trades": 5,
+              "turnover_pct": 0.20328508700601725,
+              "avg_net_bps": -8.103831696768372,
+              "total_net_bps": -40.51915848384186,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -40.51915848384186,
+              "sharpe": -5.808393533662924,
+              "sortino": -5.808393533662924
+            }
+          }
+        }
+      }
+    },
+    "H30": {
+      "n_obs": 36849,
+      "oos_ic": {
+        "ridge": 0.03660446169285413,
+        "classical": 0.08346972249072937,
+        "adaptive": 0.0934589798379046
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 630,
+              "turnover_pct": 51.29040136774403,
+              "avg_net_bps": 0.14481612863585072,
+              "total_net_bps": 91.23416104058596,
+              "win_rate": 0.5222222222222223,
+              "profit_factor": 1.2147774862894083,
+              "max_dd_bps": -40.96563513022595,
+              "sharpe": 1.8672942937489518,
+              "sortino": 3.094742843548379
+            },
+            "classical": {
+              "trades": 855,
+              "turnover_pct": 69.60840185622405,
+              "avg_net_bps": 0.3239888457141978,
+              "total_net_bps": 277.0104630856391,
+              "win_rate": 0.543859649122807,
+              "profit_factor": 1.5374134718726464,
+              "max_dd_bps": -17.234711580488522,
+              "sharpe": 4.8046804824733975,
+              "sortino": 8.245795693336719
+            },
+            "adaptive": {
+              "trades": 1146,
+              "turnover_pct": 93.29968248799153,
+              "avg_net_bps": 0.19326029563338631,
+              "total_net_bps": 221.4762987958607,
+              "win_rate": 0.5296684118673648,
+              "profit_factor": 1.2857623081070988,
+              "max_dd_bps": -38.13031188947724,
+              "sharpe": 3.1603061952480767,
+              "sortino": 4.88117180914858
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 630,
+              "turnover_pct": 51.29040136774403,
+              "avg_net_bps": -2.0451838713641495,
+              "total_net_bps": -1288.4658389594142,
+              "win_rate": 0.14126984126984127,
+              "profit_factor": 0.07315983820566747,
+              "max_dd_bps": -1288.465838959414,
+              "sharpe": -26.371096980977047,
+              "sortino": -34.04486921792386
+            },
+            "classical": {
+              "trades": 855,
+              "turnover_pct": 69.60840185622405,
+              "avg_net_bps": -1.8660111542858022,
+              "total_net_bps": -1595.4395369143608,
+              "win_rate": 0.15321637426900586,
+              "profit_factor": 0.09578833212684068,
+              "max_dd_bps": -1595.439536914361,
+              "sharpe": -27.672518642766846,
+              "sortino": -36.38728377136483
+            },
+            "adaptive": {
+              "trades": 1146,
+              "turnover_pct": 93.29968248799153,
+              "avg_net_bps": -1.9967397043666135,
+              "total_net_bps": -2288.263701204139,
+              "win_rate": 0.14921465968586387,
+              "profit_factor": 0.08398605939736417,
+              "max_dd_bps": -2288.26370120414,
+              "sharpe": -32.65186383642009,
+              "sortino": -42.08737620636884
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 630,
+              "turnover_pct": 51.29040136774403,
+              "avg_net_bps": -5.527183871364149,
+              "total_net_bps": -3482.1258389594136,
+              "win_rate": 0.004761904761904762,
+              "profit_factor": 0.0011007550856214272,
+              "max_dd_bps": -3482.1258389594154,
+              "sharpe": -71.26884968353225,
+              "sortino": -73.30037501886939
+            },
+            "classical": {
+              "trades": 855,
+              "turnover_pct": 69.60840185622405,
+              "avg_net_bps": -5.348011154285802,
+              "total_net_bps": -4572.549536914361,
+              "win_rate": 0.007017543859649123,
+              "profit_factor": 0.0005829497673718053,
+              "max_dd_bps": -4572.549536914356,
+              "sharpe": -79.30978227476983,
+              "sortino": -81.57227258091562
+            },
+            "adaptive": {
+              "trades": 1146,
+              "turnover_pct": 93.29968248799153,
+              "avg_net_bps": -5.478739704366613,
+              "total_net_bps": -6278.635701204139,
+              "win_rate": 0.007853403141361256,
+              "profit_factor": 0.002097820755921214,
+              "max_dd_bps": -6278.635701204155,
+              "sharpe": -89.59157892786692,
+              "sortino": -94.15691643979422
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 630,
+              "turnover_pct": 51.29040136774403,
+              "avg_net_bps": -9.855183871364149,
+              "total_net_bps": -6208.765838959414,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -6208.765838959415,
+              "sharpe": -127.0751316182419,
+              "sortino": -127.0751316182419
+            },
+            "classical": {
+              "trades": 855,
+              "turnover_pct": 69.60840185622405,
+              "avg_net_bps": -9.676011154285801,
+              "total_net_bps": -8272.98953691436,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -8272.989536914369,
+              "sharpe": -143.493032418167,
+              "sortino": -143.493032418167
+            },
+            "adaptive": {
+              "trades": 1146,
+              "turnover_pct": 93.29968248799153,
+              "avg_net_bps": -9.806739704366613,
+              "total_net_bps": -11238.52370120414,
+              "win_rate": 0.0008726003490401396,
+              "profit_factor": 0.00038195475347457174,
+              "max_dd_bps": -11238.523701204136,
+              "sharpe": -160.36558436031433,
+              "sortino": -163.64839543818306
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 33,
+              "turnover_pct": 2.686640071643735,
+              "avg_net_bps": 0.37439091674695874,
+              "total_net_bps": 12.354900252649639,
+              "win_rate": 0.6060606060606061,
+              "profit_factor": 1.6896701618042411,
+              "max_dd_bps": -4.52390326868324,
+              "sharpe": 1.218366005736859,
+              "sortino": 1.9679951560551674
+            },
+            "classical": {
+              "trades": 243,
+              "turnover_pct": 19.78344052755841,
+              "avg_net_bps": 0.5902275416683261,
+              "total_net_bps": 143.42529262540324,
+              "win_rate": 0.6008230452674898,
+              "profit_factor": 2.120270746893618,
+              "max_dd_bps": -13.641549099688262,
+              "sharpe": 4.382929866710322,
+              "sortino": 7.649400578740598
+            },
+            "adaptive": {
+              "trades": 874,
+              "turnover_pct": 71.1552552308068,
+              "avg_net_bps": 0.23962467318048233,
+              "total_net_bps": 209.43196435974156,
+              "win_rate": 0.5411899313501144,
+              "profit_factor": 1.3533878898186913,
+              "max_dd_bps": -38.17514201160915,
+              "sharpe": 3.4341250809011967,
+              "sortino": 5.286624938545501
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 33,
+              "turnover_pct": 2.686640071643735,
+              "avg_net_bps": -1.8156090832530414,
+              "total_net_bps": -59.91509974735037,
+              "win_rate": 0.09090909090909091,
+              "profit_factor": 0.06263990216798976,
+              "max_dd_bps": -59.91509974735036,
+              "sharpe": -5.908467026826011,
+              "sortino": -6.895249089086311
+            },
+            "classical": {
+              "trades": 243,
+              "turnover_pct": 19.78344052755841,
+              "avg_net_bps": -1.5997724583316737,
+              "total_net_bps": -388.7447073745967,
+              "win_rate": 0.2139917695473251,
+              "profit_factor": 0.15544613295375437,
+              "max_dd_bps": -388.74470737459666,
+              "sharpe": -11.879639617872412,
+              "sortino": -16.939859104157883
+            },
+            "adaptive": {
+              "trades": 874,
+              "turnover_pct": 71.1552552308068,
+              "avg_net_bps": -1.9503753268195179,
+              "total_net_bps": -1704.6280356402585,
+              "win_rate": 0.16247139588100687,
+              "profit_factor": 0.08449588712285717,
+              "max_dd_bps": -1704.6280356402585,
+              "sharpe": -27.951348824405283,
+              "sortino": -35.14559209666778
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 33,
+              "turnover_pct": 2.686640071643735,
+              "avg_net_bps": -5.2976090832530405,
+              "total_net_bps": -174.82109974735033,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -174.82109974735036,
+              "sharpe": -17.239806122435102,
+              "sortino": -17.239806122435102
+            },
+            "classical": {
+              "trades": 243,
+              "turnover_pct": 19.78344052755841,
+              "avg_net_bps": -5.081772458331674,
+              "total_net_bps": -1234.8707073745968,
+              "win_rate": 0.00823045267489712,
+              "profit_factor": 0.0014766890790312596,
+              "max_dd_bps": -1234.8707073745968,
+              "sharpe": -37.73638251527748,
+              "sortino": -38.92617892283502
+            },
+            "adaptive": {
+              "trades": 874,
+              "turnover_pct": 71.1552552308068,
+              "avg_net_bps": -5.432375326819518,
+              "total_net_bps": -4747.896035640259,
+              "win_rate": 0.008009153318077803,
+              "profit_factor": 0.0010252868465831704,
+              "max_dd_bps": -4747.896035640251,
+              "sharpe": -77.85281920718022,
+              "sortino": -80.49356345788586
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 33,
+              "turnover_pct": 2.686640071643735,
+              "avg_net_bps": -9.62560908325304,
+              "total_net_bps": -317.64509974735034,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -317.6450997473503,
+              "sharpe": -31.32425058130821,
+              "sortino": -31.32425058130821
+            },
+            "classical": {
+              "trades": 243,
+              "turnover_pct": 19.78344052755841,
+              "avg_net_bps": -9.409772458331675,
+              "total_net_bps": -2286.574707374597,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -2286.5747073745943,
+              "sharpe": -69.87537828206929,
+              "sortino": -69.87537828206929
+            },
+            "adaptive": {
+              "trades": 874,
+              "turnover_pct": 71.1552552308068,
+              "avg_net_bps": -9.760375326819519,
+              "total_net_bps": -8530.568035640259,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -8530.568035640266,
+              "sharpe": -139.87854115337498,
+              "sortino": -139.87854115337498
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.08141333550435562,
+              "avg_net_bps": 0.8905081510531313,
+              "total_net_bps": 0.8905081510531313,
+              "win_rate": 1.0,
+              "profit_factor": 99.9,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 37,
+              "turnover_pct": 3.012293413661158,
+              "avg_net_bps": 0.3522408604778779,
+              "total_net_bps": 13.032911837681482,
+              "win_rate": 0.6216216216216216,
+              "profit_factor": 1.6139116440940566,
+              "max_dd_bps": -8.98629534703057,
+              "sharpe": 1.114702249012938,
+              "sortino": 1.5565494090955192
+            },
+            "adaptive": {
+              "trades": 508,
+              "turnover_pct": 41.35797443621265,
+              "avg_net_bps": 0.39961054338617696,
+              "total_net_bps": 203.0021560401779,
+              "win_rate": 0.6023622047244095,
+              "profit_factor": 1.7007312955058482,
+              "max_dd_bps": -20.119274933166693,
+              "sharpe": 4.604667693107995,
+              "sortino": 7.278832028519064
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.08141333550435562,
+              "avg_net_bps": -1.2994918489468685,
+              "total_net_bps": -1.2994918489468685,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1.2994918489468685,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 37,
+              "turnover_pct": 3.012293413661158,
+              "avg_net_bps": -1.8377591395221224,
+              "total_net_bps": -67.99708816231853,
+              "win_rate": 0.16216216216216217,
+              "profit_factor": 0.08046261838910009,
+              "max_dd_bps": -68.83650180328995,
+              "sharpe": -5.815776861293605,
+              "sortino": -7.18523267895718
+            },
+            "adaptive": {
+              "trades": 508,
+              "turnover_pct": 41.35797443621265,
+              "avg_net_bps": -1.7903894566138228,
+              "total_net_bps": -909.517843959822,
+              "win_rate": 0.1594488188976378,
+              "profit_factor": 0.09191592716426056,
+              "max_dd_bps": -909.5178439598221,
+              "sharpe": -20.630457893058747,
+              "sortino": -26.067583950060193
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.08141333550435562,
+              "avg_net_bps": -4.781491848946868,
+              "total_net_bps": -4.781491848946868,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -4.781491848946868,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 37,
+              "turnover_pct": 3.012293413661158,
+              "avg_net_bps": -5.319759139522121,
+              "total_net_bps": -196.83108816231848,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -196.83108816231848,
+              "sharpe": -16.834922186447656,
+              "sortino": -16.834922186447656
+            },
+            "adaptive": {
+              "trades": 508,
+              "turnover_pct": 41.35797443621265,
+              "avg_net_bps": -5.272389456613823,
+              "total_net_bps": -2678.373843959822,
+              "win_rate": 0.00984251968503937,
+              "profit_factor": 0.0009191509747521912,
+              "max_dd_bps": -2678.3738439598214,
+              "sharpe": -60.75315528622431,
+              "sortino": -63.269345775582536
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.08141333550435562,
+              "avg_net_bps": -9.109491848946869,
+              "total_net_bps": -9.109491848946869,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -9.109491848946869,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 37,
+              "turnover_pct": 3.012293413661158,
+              "avg_net_bps": -9.647759139522122,
+              "total_net_bps": -356.96708816231853,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -356.9670881623184,
+              "sharpe": -30.53132108572013,
+              "sortino": -30.53132108572013
+            },
+            "adaptive": {
+              "trades": 508,
+              "turnover_pct": 41.35797443621265,
+              "avg_net_bps": -9.600389456613822,
+              "total_net_bps": -4876.997843959822,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -4876.997843959826,
+              "sharpe": -110.62421626199128,
+              "sortino": -110.62421626199128
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 4,
+              "turnover_pct": 0.32565334201742246,
+              "avg_net_bps": 0.5161585136014243,
+              "total_net_bps": 2.064634054405697,
+              "win_rate": 0.5,
+              "profit_factor": 1.691075337630874,
+              "max_dd_bps": -2.2231888260596393,
+              "sharpe": 0.3765816454685934,
+              "sortino": 1.0007583923221774
+            },
+            "adaptive": {
+              "trades": 217,
+              "turnover_pct": 17.66669380444517,
+              "avg_net_bps": 0.2563929029469208,
+              "total_net_bps": 55.63725993948181,
+              "win_rate": 0.543778801843318,
+              "profit_factor": 1.3705489248295064,
+              "max_dd_bps": -15.89989012571544,
+              "sharpe": 1.7314048484320814,
+              "sortino": 2.5752291455721643
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 4,
+              "turnover_pct": 0.32565334201742246,
+              "avg_net_bps": -1.6738414863985756,
+              "total_net_bps": -6.695365945594302,
+              "win_rate": 0.25,
+              "profit_factor": 0.22708387351327464,
+              "max_dd_bps": -6.695365945594302,
+              "sharpe": -1.2212100829326173,
+              "sortino": -2.1456526318512457
+            },
+            "adaptive": {
+              "trades": 217,
+              "turnover_pct": 17.66669380444517,
+              "avg_net_bps": -1.9336070970530792,
+              "total_net_bps": -419.59274006051817,
+              "win_rate": 0.15207373271889402,
+              "profit_factor": 0.10135151169651144,
+              "max_dd_bps": -419.5927400605181,
+              "sharpe": -13.057524854708893,
+              "sortino": -16.601683435326823
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 4,
+              "turnover_pct": 0.32565334201742246,
+              "avg_net_bps": -5.155841486398575,
+              "total_net_bps": -20.6233659455943,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -20.6233659455943,
+              "sharpe": -3.7616259725641314,
+              "sortino": -3.7616259725641314
+            },
+            "adaptive": {
+              "trades": 217,
+              "turnover_pct": 17.66669380444517,
+              "avg_net_bps": -5.415607097053079,
+              "total_net_bps": -1175.186740060518,
+              "win_rate": 0.013824884792626729,
+              "profit_factor": 0.0014721735983207935,
+              "max_dd_bps": -1175.186740060518,
+              "sharpe": -36.5712477891093,
+              "sortino": -38.42252854551374
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 0,
+              "turnover_pct": 0.0,
+              "avg_net_bps": 0.0,
+              "total_net_bps": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": 0.0,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 4,
+              "turnover_pct": 0.32565334201742246,
+              "avg_net_bps": -9.483841486398576,
+              "total_net_bps": -37.935365945594306,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -37.935365945594306,
+              "sharpe": -6.919270995632826,
+              "sortino": -6.919270995632826
+            },
+            "adaptive": {
+              "trades": 217,
+              "turnover_pct": 17.66669380444517,
+              "avg_net_bps": -9.74360709705308,
+              "total_net_bps": -2114.3627400605183,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -2114.362740060518,
+              "sharpe": -65.79795452664086,
+              "sortino": -65.79795452664086
+            }
+          }
+        }
+      }
+    },
+    "H60": {
+      "n_obs": 36759,
+      "oos_ic": {
+        "ridge": 0.0022790224208820878,
+        "classical": 0.04701525761653997,
+        "adaptive": 0.062112832764465616
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 522,
+              "turnover_pct": 85.20362360238309,
+              "avg_net_bps": 0.22046039267237952,
+              "total_net_bps": 115.0803249749821,
+              "win_rate": 0.5191570881226054,
+              "profit_factor": 1.2079017476213847,
+              "max_dd_bps": -60.915236559987,
+              "sharpe": 1.6794207081993724,
+              "sortino": 2.8415723754635387
+            },
+            "classical": {
+              "trades": 545,
+              "turnover_pct": 88.95780625153023,
+              "avg_net_bps": 0.3160041952640255,
+              "total_net_bps": 172.2222864188939,
+              "win_rate": 0.5376146788990825,
+              "profit_factor": 1.3103963890738153,
+              "max_dd_bps": -40.173572046129,
+              "sharpe": 2.445264330638655,
+              "sortino": 3.989724333577475
+            },
+            "adaptive": {
+              "trades": 599,
+              "turnover_pct": 97.77197421039745,
+              "avg_net_bps": 0.2546431110094607,
+              "total_net_bps": 152.53122349466696,
+              "win_rate": 0.5325542570951586,
+              "profit_factor": 1.2498407994398595,
+              "max_dd_bps": -38.2524187771828,
+              "sharpe": 2.0528252601751884,
+              "sortino": 3.179429866397466
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 522,
+              "turnover_pct": 85.20362360238309,
+              "avg_net_bps": -1.9695396073276203,
+              "total_net_bps": -1028.0996750250179,
+              "win_rate": 0.24521072796934865,
+              "profit_factor": 0.1921224230389808,
+              "max_dd_bps": -1030.2601811071531,
+              "sharpe": -15.00353674449057,
+              "sortino": -21.10524519743788
+            },
+            "classical": {
+              "trades": 545,
+              "turnover_pct": 88.95780625153023,
+              "avg_net_bps": -1.8739958047359744,
+              "total_net_bps": -1021.3277135811061,
+              "win_rate": 0.25688073394495414,
+              "profit_factor": 0.20595725354104374,
+              "max_dd_bps": -1022.9902182364093,
+              "sharpe": -14.501121079290401,
+              "sortino": -20.127444051648716
+            },
+            "adaptive": {
+              "trades": 599,
+              "turnover_pct": 97.77197421039745,
+              "avg_net_bps": -1.935356888990539,
+              "total_net_bps": -1159.2787765053329,
+              "win_rate": 0.21869782971619364,
+              "profit_factor": 0.1946993561261963,
+              "max_dd_bps": -1159.2787765053329,
+              "sharpe": -15.602030203857511,
+              "sortino": -21.2689505291038
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 522,
+              "turnover_pct": 85.20362360238309,
+              "avg_net_bps": -5.4515396073276206,
+              "total_net_bps": -2845.703675025018,
+              "win_rate": 0.0421455938697318,
+              "profit_factor": 0.01039324343238756,
+              "max_dd_bps": -2845.703675025019,
+              "sharpe": -41.528677315388464,
+              "sortino": -46.36301785677379
+            },
+            "classical": {
+              "trades": 545,
+              "turnover_pct": 88.95780625153023,
+              "avg_net_bps": -5.355995804735974,
+              "total_net_bps": -2919.017713581106,
+              "win_rate": 0.04220183486238532,
+              "profit_factor": 0.010522136197585345,
+              "max_dd_bps": -2919.017713581107,
+              "sharpe": -41.44510007352463,
+              "sortino": -46.06262435697303
+            },
+            "adaptive": {
+              "trades": 599,
+              "turnover_pct": 97.77197421039745,
+              "avg_net_bps": -5.417356888990539,
+              "total_net_bps": -3244.996776505333,
+              "win_rate": 0.045075125208681135,
+              "profit_factor": 0.011817143369908436,
+              "max_dd_bps": -3244.996776505336,
+              "sharpe": -43.67244423388576,
+              "sortino": -49.31098833377766
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 522,
+              "turnover_pct": 85.20362360238309,
+              "avg_net_bps": -9.779539607327619,
+              "total_net_bps": -5104.919675025018,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -5104.9196750250185,
+              "sharpe": -74.49846720362684,
+              "sortino": -74.49846720362684
+            },
+            "classical": {
+              "trades": 545,
+              "turnover_pct": 88.95780625153023,
+              "avg_net_bps": -9.683995804735975,
+              "total_net_bps": -5277.777713581107,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -5277.777713581107,
+              "sharpe": -74.93549096584105,
+              "sortino": -74.93549096584105
+            },
+            "adaptive": {
+              "trades": 599,
+              "turnover_pct": 97.77197421039745,
+              "avg_net_bps": -9.745356888990539,
+              "total_net_bps": -5837.468776505333,
+              "win_rate": 0.00333889816360601,
+              "profit_factor": 0.0003760457079341185,
+              "max_dd_bps": -5837.468776505331,
+              "sharpe": -78.56295311440336,
+              "sortino": -80.17171923853145
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 225,
+              "turnover_pct": 36.7256998286134,
+              "avg_net_bps": 0.4557305543774022,
+              "total_net_bps": 102.53937473491548,
+              "win_rate": 0.5333333333333333,
+              "profit_factor": 1.470356084899771,
+              "max_dd_bps": -26.149212006538455,
+              "sharpe": 2.2394921841111746,
+              "sortino": 3.7987987126615916
+            },
+            "classical": {
+              "trades": 318,
+              "turnover_pct": 51.90565575777361,
+              "avg_net_bps": 0.3188245027607987,
+              "total_net_bps": 101.38619187793398,
+              "win_rate": 0.5660377358490566,
+              "profit_factor": 1.3038872195076963,
+              "max_dd_bps": -37.808288930875335,
+              "sharpe": 1.8332543668866892,
+              "sortino": 2.8498777137394153
+            },
+            "adaptive": {
+              "trades": 557,
+              "turnover_pct": 90.91651024238962,
+              "avg_net_bps": 0.15675197823782805,
+              "total_net_bps": 87.31085187847022,
+              "win_rate": 0.518850987432675,
+              "profit_factor": 1.1426358182522138,
+              "max_dd_bps": -74.80938693490981,
+              "sharpe": 1.2191025453893696,
+              "sortino": 1.9610522064772322
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 225,
+              "turnover_pct": 36.7256998286134,
+              "avg_net_bps": -1.7342694456225978,
+              "total_net_bps": -390.2106252650845,
+              "win_rate": 0.3022222222222222,
+              "profit_factor": 0.238864496319207,
+              "max_dd_bps": -390.3386284873001,
+              "sharpe": -8.522322743798926,
+              "sortino": -12.469067095219144
+            },
+            "classical": {
+              "trades": 318,
+              "turnover_pct": 51.90565575777361,
+              "avg_net_bps": -1.871175497239201,
+              "total_net_bps": -595.0338081220659,
+              "win_rate": 0.2610062893081761,
+              "profit_factor": 0.20591064229623246,
+              "max_dd_bps": -595.0338081220658,
+              "sharpe": -10.759338199607528,
+              "sortino": -14.391748938544286
+            },
+            "adaptive": {
+              "trades": 557,
+              "turnover_pct": 90.91651024238962,
+              "avg_net_bps": -2.033248021762172,
+              "total_net_bps": -1132.5191481215297,
+              "win_rate": 0.23518850987432674,
+              "profit_factor": 0.18123291983236067,
+              "max_dd_bps": -1133.9712973729725,
+              "sharpe": -15.813119978475557,
+              "sortino": -21.54660798945779
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 225,
+              "turnover_pct": 36.7256998286134,
+              "avg_net_bps": -5.216269445622598,
+              "total_net_bps": -1173.6606252650845,
+              "win_rate": 0.035555555555555556,
+              "profit_factor": 0.01179162346637088,
+              "max_dd_bps": -1173.660625265084,
+              "sharpe": -25.63311707210166,
+              "sortino": -28.203915056557047
+            },
+            "classical": {
+              "trades": 318,
+              "turnover_pct": 51.90565575777361,
+              "avg_net_bps": -5.353175497239201,
+              "total_net_bps": -1702.309808122066,
+              "win_rate": 0.04716981132075472,
+              "profit_factor": 0.011065278963154731,
+              "max_dd_bps": -1702.3098081220674,
+              "sharpe": -30.780985376106553,
+              "sortino": -34.26880421967316
+            },
+            "adaptive": {
+              "trades": 557,
+              "turnover_pct": 90.91651024238962,
+              "avg_net_bps": -5.515248021762171,
+              "total_net_bps": -3071.9931481215294,
+              "win_rate": 0.03590664272890485,
+              "profit_factor": 0.009243912437083902,
+              "max_dd_bps": -3071.9931481215276,
+              "sharpe": -42.8935760643649,
+              "sortino": -47.20726453417444
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 225,
+              "turnover_pct": 36.7256998286134,
+              "avg_net_bps": -9.544269445622596,
+              "total_net_bps": -2147.460625265084,
+              "win_rate": 0.0044444444444444444,
+              "profit_factor": 0.0005300309050885092,
+              "max_dd_bps": -2147.4606252650856,
+              "sharpe": -46.901215249268276,
+              "sortino": -48.13707459495069
+            },
+            "classical": {
+              "trades": 318,
+              "turnover_pct": 51.90565575777361,
+              "avg_net_bps": -9.681175497239202,
+              "total_net_bps": -3078.613808122066,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -3078.6138081220647,
+              "sharpe": -55.66716831116911,
+              "sortino": -55.66716831116911
+            },
+            "adaptive": {
+              "trades": 557,
+              "turnover_pct": 90.91651024238962,
+              "avg_net_bps": -9.843248021762172,
+              "total_net_bps": -5482.68914812153,
+              "win_rate": 0.0017953321364452424,
+              "profit_factor": 0.00020597326434678597,
+              "max_dd_bps": -5482.689148121536,
+              "sharpe": -76.55360304303495,
+              "sortino": -77.4018768275215
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 19,
+              "turnover_pct": 3.1012813188606874,
+              "avg_net_bps": 0.1855407858847773,
+              "total_net_bps": 3.5252749318107686,
+              "win_rate": 0.631578947368421,
+              "profit_factor": 1.2137486912771325,
+              "max_dd_bps": -7.996702669455698,
+              "sharpe": 0.3285072989128527,
+              "sortino": 0.48711173812705955
+            },
+            "classical": {
+              "trades": 138,
+              "turnover_pct": 22.525095894882885,
+              "avg_net_bps": 0.3242751667294766,
+              "total_net_bps": 44.74997300866777,
+              "win_rate": 0.5362318840579711,
+              "profit_factor": 1.329601514496244,
+              "max_dd_bps": -35.94283278997183,
+              "sharpe": 1.3157661816138737,
+              "sortino": 2.186815760520077
+            },
+            "adaptive": {
+              "trades": 480,
+              "turnover_pct": 78.34815963437526,
+              "avg_net_bps": 0.3396826760767786,
+              "total_net_bps": 163.04768451685374,
+              "win_rate": 0.5270833333333333,
+              "profit_factor": 1.3195417790619113,
+              "max_dd_bps": -44.323728028976895,
+              "sharpe": 2.3448129671955016,
+              "sortino": 3.901126491394568
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 19,
+              "turnover_pct": 3.1012813188606874,
+              "avg_net_bps": -2.0044592141152227,
+              "total_net_bps": -38.08472506818923,
+              "win_rate": 0.21052631578947367,
+              "profit_factor": 0.1031961723121036,
+              "max_dd_bps": -39.4717010071943,
+              "sharpe": -3.5489743081011507,
+              "sortino": -4.238149385367009
+            },
+            "classical": {
+              "trades": 138,
+              "turnover_pct": 22.525095894882885,
+              "avg_net_bps": -1.8657248332705236,
+              "total_net_bps": -257.47002699133225,
+              "win_rate": 0.2463768115942029,
+              "profit_factor": 0.18662060924875654,
+              "max_dd_bps": -259.6073789289537,
+              "sharpe": -7.570291812886428,
+              "sortino": -10.219065595344537
+            },
+            "adaptive": {
+              "trades": 480,
+              "turnover_pct": 78.34815963437526,
+              "avg_net_bps": -1.8503173239232216,
+              "total_net_bps": -888.1523154831464,
+              "win_rate": 0.25416666666666665,
+              "profit_factor": 0.2250822561504392,
+              "max_dd_bps": -888.1523154831464,
+              "sharpe": -12.772650359069187,
+              "sortino": -17.89697373135203
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 19,
+              "turnover_pct": 3.1012813188606874,
+              "avg_net_bps": -5.486459214115222,
+              "total_net_bps": -104.24272506818923,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -104.24272506818923,
+              "sharpe": -9.713993009298758,
+              "sortino": -9.713993009298758
+            },
+            "classical": {
+              "trades": 138,
+              "turnover_pct": 22.525095894882885,
+              "avg_net_bps": -5.347724833270523,
+              "total_net_bps": -737.9860269913322,
+              "win_rate": 0.028985507246376812,
+              "profit_factor": 0.009544998781735724,
+              "max_dd_bps": -737.9860269913321,
+              "sharpe": -21.698718268069094,
+              "sortino": -23.696035978332535
+            },
+            "adaptive": {
+              "trades": 480,
+              "turnover_pct": 78.34815963437526,
+              "avg_net_bps": -5.332317323923221,
+              "total_net_bps": -2559.5123154831463,
+              "win_rate": 0.052083333333333336,
+              "profit_factor": 0.015846134469266655,
+              "max_dd_bps": -2559.5123154831463,
+              "sharpe": -36.808726752700984,
+              "sortino": -42.20262555224712
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 19,
+              "turnover_pct": 3.1012813188606874,
+              "avg_net_bps": -9.814459214115223,
+              "total_net_bps": -186.47472506818923,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -186.47472506818923,
+              "sharpe": -17.376888166904514,
+              "sortino": -17.376888166904514
+            },
+            "classical": {
+              "trades": 138,
+              "turnover_pct": 22.525095894882885,
+              "avg_net_bps": -9.675724833270522,
+              "total_net_bps": -1335.250026991332,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1335.250026991332,
+              "sharpe": -39.25984109920941,
+              "sortino": -39.25984109920941
+            },
+            "adaptive": {
+              "trades": 480,
+              "turnover_pct": 78.34815963437526,
+              "avg_net_bps": -9.66031732392322,
+              "total_net_bps": -4636.952315483146,
+              "win_rate": 0.004166666666666667,
+              "profit_factor": 0.000672017612350395,
+              "max_dd_bps": -4636.952315483143,
+              "sharpe": -66.6846999381227,
+              "sortino": -68.3613692924945
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.16322533257161512,
+              "avg_net_bps": -1.142173498090529,
+              "total_net_bps": -1.142173498090529,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1.142173498090529,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 33,
+              "turnover_pct": 5.386435974863299,
+              "avg_net_bps": 0.9267220547675326,
+              "total_net_bps": 30.581827807328573,
+              "win_rate": 0.6666666666666666,
+              "profit_factor": 2.100588328033352,
+              "max_dd_bps": -9.75809573593346,
+              "sharpe": 1.6295757545000782,
+              "sortino": 2.865416743011205
+            },
+            "adaptive": {
+              "trades": 376,
+              "turnover_pct": 61.37272504692728,
+              "avg_net_bps": 0.2216743886120485,
+              "total_net_bps": 83.34957011813023,
+              "win_rate": 0.5319148936170213,
+              "profit_factor": 1.1956943967626115,
+              "max_dd_bps": -42.19613145785371,
+              "sharpe": 1.3556882366260072,
+              "sortino": 2.204840033363262
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.16322533257161512,
+              "avg_net_bps": -3.332173498090529,
+              "total_net_bps": -3.332173498090529,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -3.332173498090529,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 33,
+              "turnover_pct": 5.386435974863299,
+              "avg_net_bps": -1.2632779452324674,
+              "total_net_bps": -41.68817219267142,
+              "win_rate": 0.3333333333333333,
+              "profit_factor": 0.39560167638460075,
+              "max_dd_bps": -43.530833178723185,
+              "sharpe": -2.2213856896520134,
+              "sortino": -3.440994117435684
+            },
+            "adaptive": {
+              "trades": 376,
+              "turnover_pct": 61.37272504692728,
+              "avg_net_bps": -1.9683256113879515,
+              "total_net_bps": -740.0904298818698,
+              "win_rate": 0.2526595744680851,
+              "profit_factor": 0.20502236976181384,
+              "max_dd_bps": -740.09042988187,
+              "sharpe": -12.037637247658589,
+              "sortino": -16.494620053745262
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.16322533257161512,
+              "avg_net_bps": -6.814173498090529,
+              "total_net_bps": -6.814173498090529,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -6.814173498090529,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 33,
+              "turnover_pct": 5.386435974863299,
+              "avg_net_bps": -4.745277945232467,
+              "total_net_bps": -156.5941721926714,
+              "win_rate": 0.09090909090909091,
+              "profit_factor": 0.01506129666027892,
+              "max_dd_bps": -156.59417219267138,
+              "sharpe": -8.344238542865522,
+              "sortino": -9.482781208730897
+            },
+            "adaptive": {
+              "trades": 376,
+              "turnover_pct": 61.37272504692728,
+              "avg_net_bps": -5.450325611387951,
+              "total_net_bps": -2049.3224298818695,
+              "win_rate": 0.05319148936170213,
+              "profit_factor": 0.011233907485009737,
+              "max_dd_bps": -2049.32242988187,
+              "sharpe": -33.33241320029738,
+              "sortino": -37.4553183686696
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 1,
+              "turnover_pct": 0.16322533257161512,
+              "avg_net_bps": -11.142173498090528,
+              "total_net_bps": -11.142173498090528,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -11.142173498090528,
+              "sharpe": 0.0,
+              "sortino": 0.0
+            },
+            "classical": {
+              "trades": 33,
+              "turnover_pct": 5.386435974863299,
+              "avg_net_bps": -9.073277945232467,
+              "total_net_bps": -299.4181721926714,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -299.4181721926714,
+              "sharpe": -15.954723077244635,
+              "sortino": -15.954723077244635
+            },
+            "adaptive": {
+              "trades": 376,
+              "turnover_pct": 61.37272504692728,
+              "avg_net_bps": -9.778325611387952,
+              "total_net_bps": -3676.65042988187,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -3676.65042988187,
+              "sharpe": -59.801049134536534,
+              "sortino": -59.801049134536534
+            }
+          }
+        }
+      }
+    },
+    "H90": {
+      "n_obs": 36669,
+      "oos_ic": {
+        "ridge": 0.0072143997799319,
+        "classical": 0.01872297834350109,
+        "adaptive": 0.021958239791272437
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 390,
+              "turnover_pct": 95.72118137936677,
+              "avg_net_bps": 0.14827292481419468,
+              "total_net_bps": 57.82644067753593,
+              "win_rate": 0.5076923076923077,
+              "profit_factor": 1.1079082294561147,
+              "max_dd_bps": -98.30516325102467,
+              "sharpe": 0.7768573528843381,
+              "sortino": 1.1592632895254082
+            },
+            "classical": {
+              "trades": 388,
+              "turnover_pct": 95.23030352613925,
+              "avg_net_bps": 0.3545544085931707,
+              "total_net_bps": 137.56711053415023,
+              "win_rate": 0.5309278350515464,
+              "profit_factor": 1.2871156061497242,
+              "max_dd_bps": -63.68984371885404,
+              "sharpe": 1.8858048000766663,
+              "sortino": 2.9340550710969375
+            },
+            "adaptive": {
+              "trades": 402,
+              "turnover_pct": 98.6664484987319,
+              "avg_net_bps": -0.03414112690942198,
+              "total_net_bps": -13.724733017587639,
+              "win_rate": 0.5074626865671642,
+              "profit_factor": 0.9754673053094041,
+              "max_dd_bps": -105.73287238974217,
+              "sharpe": -0.1910215888551349,
+              "sortino": -0.2998638346119799
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 390,
+              "turnover_pct": 95.72118137936677,
+              "avg_net_bps": -2.0417270751858054,
+              "total_net_bps": -796.273559322464,
+              "win_rate": 0.258974358974359,
+              "profit_factor": 0.24919960359800394,
+              "max_dd_bps": -798.6172990551088,
+              "sharpe": -10.697372382238736,
+              "sortino": -14.438474141627056
+            },
+            "classical": {
+              "trades": 388,
+              "turnover_pct": 95.23030352613925,
+              "avg_net_bps": -1.8354455914068293,
+              "total_net_bps": -712.1528894658497,
+              "win_rate": 0.2809278350515464,
+              "profit_factor": 0.28829057576724626,
+              "max_dd_bps": -713.7878710350853,
+              "sharpe": -9.762372213304428,
+              "sortino": -13.92808709447602
+            },
+            "adaptive": {
+              "trades": 402,
+              "turnover_pct": 98.6664484987319,
+              "avg_net_bps": -2.224141126909422,
+              "total_net_bps": -894.1047330175876,
+              "win_rate": 0.236318407960199,
+              "profit_factor": 0.20352687454040533,
+              "max_dd_bps": -894.104733017588,
+              "sharpe": -12.444198840520373,
+              "sortino": -17.01145405726146
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 390,
+              "turnover_pct": 95.72118137936677,
+              "avg_net_bps": -5.523727075185804,
+              "total_net_bps": -2154.253559322464,
+              "win_rate": 0.05897435897435897,
+              "profit_factor": 0.0187643529757072,
+              "max_dd_bps": -2154.2535593224625,
+              "sharpe": -28.94087372365359,
+              "sortino": -32.25276583124876
+            },
+            "classical": {
+              "trades": 388,
+              "turnover_pct": 95.23030352613925,
+              "avg_net_bps": -5.31744559140683,
+              "total_net_bps": -2063.16888946585,
+              "win_rate": 0.07731958762886598,
+              "profit_factor": 0.023965050877154403,
+              "max_dd_bps": -2063.168889465849,
+              "sharpe": -28.28244178435145,
+              "sortino": -32.717515119730294
+            },
+            "adaptive": {
+              "trades": 402,
+              "turnover_pct": 98.6664484987319,
+              "avg_net_bps": -5.70614112690942,
+              "total_net_bps": -2293.868733017587,
+              "win_rate": 0.05472636815920398,
+              "profit_factor": 0.01723475015865858,
+              "max_dd_bps": -2293.8687330175885,
+              "sharpe": -31.926191164857517,
+              "sortino": -36.37733576547315
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 390,
+              "turnover_pct": 95.72118137936677,
+              "avg_net_bps": -9.851727075185805,
+              "total_net_bps": -3842.173559322464,
+              "win_rate": 0.002564102564102564,
+              "profit_factor": 0.00026725775884819036,
+              "max_dd_bps": -3842.173559322464,
+              "sharpe": -51.616885729869416,
+              "sortino": -52.11295733005536
+            },
+            "classical": {
+              "trades": 388,
+              "turnover_pct": 95.23030352613925,
+              "avg_net_bps": -9.64544559140683,
+              "total_net_bps": -3742.43288946585,
+              "win_rate": 0.005154639175257732,
+              "profit_factor": 0.0004900515859524119,
+              "max_dd_bps": -3742.4328894658506,
+              "sharpe": -51.30221809207445,
+              "sortino": -52.28632703418537
+            },
+            "adaptive": {
+              "trades": 402,
+              "turnover_pct": 98.6664484987319,
+              "avg_net_bps": -10.034141126909422,
+              "total_net_bps": -4033.724733017588,
+              "win_rate": 0.004975124378109453,
+              "profit_factor": 0.0012062095389321732,
+              "max_dd_bps": -4033.7247330175883,
+              "sharpe": -56.141602646687275,
+              "sortino": -57.78322265448402
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 288,
+              "turnover_pct": 70.68641086476315,
+              "avg_net_bps": 0.08721573326656797,
+              "total_net_bps": 25.118131180771574,
+              "win_rate": 0.4895833333333333,
+              "profit_factor": 1.0606552198417232,
+              "max_dd_bps": -75.77512342997669,
+              "sharpe": 0.3887956290928922,
+              "sortino": 0.618512243509733
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 72.895361204287,
+              "avg_net_bps": 0.2168818639104389,
+              "total_net_bps": 64.41391358140035,
+              "win_rate": 0.5286195286195287,
+              "profit_factor": 1.1504288394035427,
+              "max_dd_bps": -68.27080497290198,
+              "sharpe": 0.9708856742223027,
+              "sortino": 1.643278792447021
+            },
+            "adaptive": {
+              "trades": 385,
+              "turnover_pct": 94.49398674629796,
+              "avg_net_bps": -0.2130110603503952,
+              "total_net_bps": -82.00925823490215,
+              "win_rate": 0.45714285714285713,
+              "profit_factor": 0.8599183542779025,
+              "max_dd_bps": -142.72621644436816,
+              "sharpe": -1.1333712249981038,
+              "sortino": -1.7168202070716807
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 288,
+              "turnover_pct": 70.68641086476315,
+              "avg_net_bps": -2.102784266733432,
+              "total_net_bps": -605.6018688192285,
+              "win_rate": 0.2847222222222222,
+              "profit_factor": 0.25002951001607865,
+              "max_dd_bps": -609.0998023565871,
+              "sharpe": -9.37392029179499,
+              "sortino": -13.329621021112827
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 72.895361204287,
+              "avg_net_bps": -1.9731181360895609,
+              "total_net_bps": -586.0160864185996,
+              "win_rate": 0.30976430976430974,
+              "profit_factor": 0.2771257720192795,
+              "max_dd_bps": -586.3026306137925,
+              "sharpe": -8.83279079835205,
+              "sortino": -12.59096689037157
+            },
+            "adaptive": {
+              "trades": 385,
+              "turnover_pct": 94.49398674629796,
+              "avg_net_bps": -2.403011060350395,
+              "total_net_bps": -925.1592582349022,
+              "win_rate": 0.23896103896103896,
+              "profit_factor": 0.1898062974293338,
+              "max_dd_bps": -926.5458747356387,
+              "sharpe": -12.785737908037541,
+              "sortino": -17.400514918959704
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 288,
+              "turnover_pct": 70.68641086476315,
+              "avg_net_bps": -5.584784266733432,
+              "total_net_bps": -1608.4178688192283,
+              "win_rate": 0.059027777777777776,
+              "profit_factor": 0.021854197023147167,
+              "max_dd_bps": -1608.433802356587,
+              "sharpe": -24.896192819891613,
+              "sortino": -28.163941587407567
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 72.895361204287,
+              "avg_net_bps": -5.455118136089561,
+              "total_net_bps": -1620.1700864185996,
+              "win_rate": 0.08754208754208755,
+              "profit_factor": 0.022776136360789182,
+              "max_dd_bps": -1620.1700864186002,
+              "sharpe": -24.420188733285336,
+              "sortino": -28.164939363109372
+            },
+            "adaptive": {
+              "trades": 385,
+              "turnover_pct": 94.49398674629796,
+              "avg_net_bps": -5.8850110603503945,
+              "total_net_bps": -2265.729258234902,
+              "win_rate": 0.05194805194805195,
+              "profit_factor": 0.015516439853558816,
+              "max_dd_bps": -2265.729258234903,
+              "sharpe": -31.312468862532207,
+              "sortino": -35.140545121567506
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 288,
+              "turnover_pct": 70.68641086476315,
+              "avg_net_bps": -9.912784266733432,
+              "total_net_bps": -2854.8818688192287,
+              "win_rate": 0.003472222222222222,
+              "profit_factor": 0.00018413023682682002,
+              "max_dd_bps": -2854.8818688192277,
+              "sharpe": -44.18981588181068,
+              "sortino": -44.70428607162775
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 72.895361204287,
+              "avg_net_bps": -9.783118136089561,
+              "total_net_bps": -2905.5860864185997,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -2905.586086418598,
+              "sharpe": -43.7947603192679,
+              "sortino": -43.7947603192679
+            },
+            "adaptive": {
+              "trades": 385,
+              "turnover_pct": 94.49398674629796,
+              "avg_net_bps": -10.213011060350395,
+              "total_net_bps": -3932.009258234902,
+              "win_rate": 0.005194805194805195,
+              "profit_factor": 0.0005216804397899868,
+              "max_dd_bps": -3932.009258234901,
+              "sharpe": -54.340525028831145,
+              "sortino": -55.57147569409888
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 125,
+              "turnover_pct": 30.679865826720114,
+              "avg_net_bps": 0.1691680638866634,
+              "total_net_bps": 21.146007985832924,
+              "win_rate": 0.504,
+              "profit_factor": 1.126318943918004,
+              "max_dd_bps": -19.734361791927775,
+              "sharpe": 0.529455086674926,
+              "sortino": 0.9046895829998389
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 43.44269001063569,
+              "avg_net_bps": 0.18439910372924712,
+              "total_net_bps": 32.63864136007674,
+              "win_rate": 0.5819209039548022,
+              "profit_factor": 1.119503183821149,
+              "max_dd_bps": -25.067313640217016,
+              "sharpe": 0.5993683549857147,
+              "sortino": 0.8953856963067058
+            },
+            "adaptive": {
+              "trades": 356,
+              "turnover_pct": 87.37625787449889,
+              "avg_net_bps": 0.17564072815479714,
+              "total_net_bps": 62.52809922310778,
+              "win_rate": 0.4803370786516854,
+              "profit_factor": 1.131087002672374,
+              "max_dd_bps": -97.13789433353496,
+              "sharpe": 0.8885407027884641,
+              "sortino": 1.4589257044884205
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 125,
+              "turnover_pct": 30.679865826720114,
+              "avg_net_bps": -2.020831936113337,
+              "total_net_bps": -252.6039920141671,
+              "win_rate": 0.288,
+              "profit_factor": 0.23999823912508517,
+              "max_dd_bps": -254.45597499952558,
+              "sharpe": -6.3247147440734865,
+              "sortino": -8.975395325863213
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 43.44269001063569,
+              "avg_net_bps": -2.0056008962707526,
+              "total_net_bps": -354.9913586399232,
+              "win_rate": 0.3446327683615819,
+              "profit_factor": 0.269117702560803,
+              "max_dd_bps": -354.9913586399232,
+              "sharpe": -6.518978051654244,
+              "sortino": -8.426149492994343
+            },
+            "adaptive": {
+              "trades": 356,
+              "turnover_pct": 87.37625787449889,
+              "avg_net_bps": -2.014359271845203,
+              "total_net_bps": -717.1119007768923,
+              "win_rate": 0.25842696629213485,
+              "profit_factor": 0.2597178937923475,
+              "max_dd_bps": -717.1119007768923,
+              "sharpe": -10.19034834276227,
+              "sortino": -14.799224007228378
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 125,
+              "turnover_pct": 30.679865826720114,
+              "avg_net_bps": -5.502831936113337,
+              "total_net_bps": -687.853992014167,
+              "win_rate": 0.072,
+              "profit_factor": 0.018277011652550704,
+              "max_dd_bps": -687.8539920141669,
+              "sharpe": -17.2225317991721,
+              "sortino": -19.81494587694571
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 43.44269001063569,
+              "avg_net_bps": -5.487600896270753,
+              "total_net_bps": -971.3053586399233,
+              "win_rate": 0.06779661016949153,
+              "profit_factor": 0.019670209508542116,
+              "max_dd_bps": -971.3053586399233,
+              "sharpe": -17.836823799563078,
+              "sortino": -19.583581127470122
+            },
+            "adaptive": {
+              "trades": 356,
+              "turnover_pct": 87.37625787449889,
+              "avg_net_bps": -5.496359271845202,
+              "total_net_bps": -1956.703900776892,
+              "win_rate": 0.07865168539325842,
+              "profit_factor": 0.025935139534046355,
+              "max_dd_bps": -1956.7039007768913,
+              "sharpe": -27.805276039843385,
+              "sortino": -33.05528540992493
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 125,
+              "turnover_pct": 30.679865826720114,
+              "avg_net_bps": -9.830831936113338,
+              "total_net_bps": -1228.8539920141673,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1228.8539920141675,
+              "sharpe": -30.768124049162573,
+              "sortino": -30.768124049162573
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 43.44269001063569,
+              "avg_net_bps": -9.815600896270753,
+              "total_net_bps": -1737.3613586399233,
+              "win_rate": 0.005649717514124294,
+              "profit_factor": 0.000590849060090368,
+              "max_dd_bps": -1737.3613586399229,
+              "sharpe": -31.90449651551639,
+              "sortino": -32.471407607530075
+            },
+            "adaptive": {
+              "trades": 356,
+              "turnover_pct": 87.37625787449889,
+              "avg_net_bps": -9.824359271845204,
+              "total_net_bps": -3497.471900776892,
+              "win_rate": 0.008426966292134831,
+              "profit_factor": 0.00100754102920519,
+              "max_dd_bps": -3497.4719007768913,
+              "sharpe": -49.69999375178109,
+              "sortino": -51.442195089152136
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 17,
+              "turnover_pct": 4.172461752433936,
+              "avg_net_bps": 0.8434163757167836,
+              "total_net_bps": 14.338078387185321,
+              "win_rate": 0.5882352941176471,
+              "profit_factor": 1.9744159334023776,
+              "max_dd_bps": -5.141994187038604,
+              "sharpe": 1.1813485950010603,
+              "sortino": 2.4330925914970876
+            },
+            "classical": {
+              "trades": 80,
+              "turnover_pct": 19.635114129100874,
+              "avg_net_bps": 0.2149233631882363,
+              "total_net_bps": 17.193869055058904,
+              "win_rate": 0.55,
+              "profit_factor": 1.1686466774880413,
+              "max_dd_bps": -29.176679876765117,
+              "sharpe": 0.5509346359267138,
+              "sortino": 0.8017743423492526
+            },
+            "adaptive": {
+              "trades": 309,
+              "turnover_pct": 75.84062832365213,
+              "avg_net_bps": 0.5571939494451019,
+              "total_net_bps": 172.1729303785365,
+              "win_rate": 0.5307443365695793,
+              "profit_factor": 1.4659236480810023,
+              "max_dd_bps": -32.63057394552931,
+              "sharpe": 2.6204718036904215,
+              "sortino": 4.511857274293873
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 17,
+              "turnover_pct": 4.172461752433936,
+              "avg_net_bps": -1.346583624283216,
+              "total_net_bps": -22.891921612814674,
+              "win_rate": 0.35294117647058826,
+              "profit_factor": 0.32159465151987826,
+              "max_dd_bps": -25.056501016820782,
+              "sharpe": -1.8861202110837283,
+              "sortino": -2.7093044374629027
+            },
+            "classical": {
+              "trades": 80,
+              "turnover_pct": 19.635114129100874,
+              "avg_net_bps": -1.9750766368117634,
+              "total_net_bps": -158.00613094494108,
+              "win_rate": 0.3,
+              "profit_factor": 0.2274326225992164,
+              "max_dd_bps": -163.00171758981637,
+              "sharpe": -5.0629122478239985,
+              "sortino": -6.545415172817784
+            },
+            "adaptive": {
+              "trades": 309,
+              "turnover_pct": 75.84062832365213,
+              "avg_net_bps": -1.6328060505548978,
+              "total_net_bps": -504.53706962146344,
+              "win_rate": 0.30097087378640774,
+              "profit_factor": 0.33845819717519326,
+              "max_dd_bps": -504.5370696214637,
+              "sharpe": -7.679053623312527,
+              "sortino": -11.431772826710317
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 17,
+              "turnover_pct": 4.172461752433936,
+              "avg_net_bps": -4.828583624283216,
+              "total_net_bps": -82.08592161281467,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -82.0859216128147,
+              "sharpe": -6.763255545689772,
+              "sortino": -6.763255545689772
+            },
+            "classical": {
+              "trades": 80,
+              "turnover_pct": 19.635114129100874,
+              "avg_net_bps": -5.457076636811763,
+              "total_net_bps": -436.56613094494105,
+              "win_rate": 0.05,
+              "profit_factor": 0.0037468073342165832,
+              "max_dd_bps": -436.8024241284424,
+              "sharpe": -13.988672452947277,
+              "sortino": -14.79590210509408
+            },
+            "adaptive": {
+              "trades": 309,
+              "turnover_pct": 75.84062832365213,
+              "avg_net_bps": -5.114806050554897,
+              "total_net_bps": -1580.4750696214633,
+              "win_rate": 0.10355987055016182,
+              "profit_factor": 0.029449070070803104,
+              "max_dd_bps": -1580.475069621464,
+              "sharpe": -24.05482875428251,
+              "sortino": -28.891476797797957
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 17,
+              "turnover_pct": 4.172461752433936,
+              "avg_net_bps": -9.156583624283215,
+              "total_net_bps": -155.66192161281467,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -155.66192161281467,
+              "sharpe": -12.825358282098433,
+              "sortino": -12.825358282098433
+            },
+            "classical": {
+              "trades": 80,
+              "turnover_pct": 19.635114129100874,
+              "avg_net_bps": -9.785076636811763,
+              "total_net_bps": -782.8061309449411,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -782.8061309449411,
+              "sharpe": -25.08306939946467,
+              "sortino": -25.08306939946467
+            },
+            "adaptive": {
+              "trades": 309,
+              "turnover_pct": 75.84062832365213,
+              "avg_net_bps": -9.442806050554896,
+              "total_net_bps": -2917.827069621463,
+              "win_rate": 0.003236245954692557,
+              "profit_factor": 0.0007130112860467942,
+              "max_dd_bps": -2917.8270696214627,
+              "sharpe": -44.409324666642675,
+              "sortino": -45.04004690273445
+            }
+          }
+        }
+      }
+    },
+    "H120": {
+      "n_obs": 36579,
+      "oos_ic": {
+        "ridge": 0.012769948032169931,
+        "classical": 0.013782883281664772,
+        "adaptive": -0.008657772048546095
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -0.060895128041258455,
+              "total_net_bps": -17.903167644129987,
+              "win_rate": 0.5068027210884354,
+              "profit_factor": 0.9649926253393891,
+              "max_dd_bps": -118.78295838459533,
+              "sharpe": -0.24097008140972842,
+              "sortino": -0.36704554709762977
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 97.43295333388009,
+              "avg_net_bps": 0.23803371127554013,
+              "total_net_bps": 70.69601224883542,
+              "win_rate": 0.5117845117845118,
+              "profit_factor": 1.1545041188439173,
+              "max_dd_bps": -48.87934739985998,
+              "sharpe": 0.9662346853017597,
+              "sortino": 1.6156107899551388
+            },
+            "adaptive": {
+              "trades": 303,
+              "turnover_pct": 99.40129582547364,
+              "avg_net_bps": 0.17625177745249884,
+              "total_net_bps": 53.40428856810715,
+              "win_rate": 0.5181518151815182,
+              "profit_factor": 1.1099840482504888,
+              "max_dd_bps": -52.87003598197089,
+              "sharpe": 0.7143954964775268,
+              "sortino": 1.1270929275410444
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -2.2508951280412584,
+              "total_net_bps": -661.7631676441299,
+              "win_rate": 0.30612244897959184,
+              "profit_factor": 0.26625343120768774,
+              "max_dd_bps": -665.638872566963,
+              "sharpe": -8.907089937989298,
+              "sortino": -12.207711125818347
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 97.43295333388009,
+              "avg_net_bps": -1.95196628872446,
+              "total_net_bps": -579.7339877511646,
+              "win_rate": 0.2962962962962963,
+              "profit_factor": 0.3131656816160997,
+              "max_dd_bps": -579.7339877511645,
+              "sharpe": -7.923489167137689,
+              "sortino": -11.52636988485485
+            },
+            "adaptive": {
+              "trades": 303,
+              "turnover_pct": 99.40129582547364,
+              "avg_net_bps": -2.013748222547501,
+              "total_net_bps": -610.1657114318928,
+              "win_rate": 0.32673267326732675,
+              "profit_factor": 0.30303831104379725,
+              "max_dd_bps": -610.3075336149062,
+              "sharpe": -8.162259025247424,
+              "sortino": -11.55429071970608
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -5.732895128041258,
+              "total_net_bps": -1685.4711676441298,
+              "win_rate": 0.10204081632653061,
+              "profit_factor": 0.025129816001001087,
+              "max_dd_bps": -1685.4711676441295,
+              "sharpe": -22.68582479671535,
+              "sortino": -26.099343598408677
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 97.43295333388009,
+              "avg_net_bps": -5.43396628872446,
+              "total_net_bps": -1613.8879877511647,
+              "win_rate": 0.1111111111111111,
+              "profit_factor": 0.04263194561874679,
+              "max_dd_bps": -1613.8879877511642,
+              "sharpe": -22.057744169052828,
+              "sortino": -27.246101705632217
+            },
+            "adaptive": {
+              "trades": 303,
+              "turnover_pct": 99.40129582547364,
+              "avg_net_bps": -5.495748222547501,
+              "total_net_bps": -1665.2117114318928,
+              "win_rate": 0.09900990099009901,
+              "profit_factor": 0.034582393194760266,
+              "max_dd_bps": -1665.211711431892,
+              "sharpe": -22.275734388099607,
+              "sortino": -26.126586320020543
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -10.060895128041258,
+              "total_net_bps": -2957.90316764413,
+              "win_rate": 0.003401360544217687,
+              "profit_factor": 0.00013438419129774471,
+              "max_dd_bps": -2957.903167644129,
+              "sharpe": -39.81229362743515,
+              "sortino": -40.14679424005762
+            },
+            "classical": {
+              "trades": 297,
+              "turnover_pct": 97.43295333388009,
+              "avg_net_bps": -9.76196628872446,
+              "total_net_bps": -2899.3039877511646,
+              "win_rate": 0.006734006734006734,
+              "profit_factor": 0.0012331981297369267,
+              "max_dd_bps": -2899.3039877511637,
+              "sharpe": -39.62611167286923,
+              "sortino": -40.54917532993032
+            },
+            "adaptive": {
+              "trades": 303,
+              "turnover_pct": 99.40129582547364,
+              "avg_net_bps": -9.823748222547502,
+              "total_net_bps": -2976.595711431893,
+              "win_rate": 0.009900990099009901,
+              "profit_factor": 0.0006040529869969338,
+              "max_dd_bps": -2976.5957114318926,
+              "sharpe": -39.81827355249486,
+              "sortino": -40.846802325472765
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 238,
+              "turnover_pct": 78.07758549987697,
+              "avg_net_bps": -0.1541085689480697,
+              "total_net_bps": -36.67783940964059,
+              "win_rate": 0.47478991596638653,
+              "profit_factor": 0.9197084507920593,
+              "max_dd_bps": -98.81523490498672,
+              "sharpe": -0.5272056605614313,
+              "sortino": -0.9347267836380106
+            },
+            "classical": {
+              "trades": 248,
+              "turnover_pct": 81.35815631919954,
+              "avg_net_bps": 0.4647456947816146,
+              "total_net_bps": 115.25693230584042,
+              "win_rate": 0.5161290322580645,
+              "profit_factor": 1.3145619882803323,
+              "max_dd_bps": -30.783815762156834,
+              "sharpe": 1.7274288118982557,
+              "sortino": 3.229433669509407
+            },
+            "adaptive": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": 0.3624571716467179,
+              "total_net_bps": 106.56240846413507,
+              "win_rate": 0.5102040816326531,
+              "profit_factor": 1.2459292014505665,
+              "max_dd_bps": -41.83886805676795,
+              "sharpe": 1.4803420471837399,
+              "sortino": 2.592977903429404
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 238,
+              "turnover_pct": 78.07758549987697,
+              "avg_net_bps": -2.3441085689480703,
+              "total_net_bps": -557.8978394096407,
+              "win_rate": 0.33613445378151263,
+              "profit_factor": 0.2709718320165908,
+              "max_dd_bps": -557.8978394096404,
+              "sharpe": -8.019199159109823,
+              "sortino": -12.060544119209567
+            },
+            "classical": {
+              "trades": 248,
+              "turnover_pct": 81.35815631919954,
+              "avg_net_bps": -1.7252543052183853,
+              "total_net_bps": -427.86306769415955,
+              "win_rate": 0.3467741935483871,
+              "profit_factor": 0.36713045700315106,
+              "max_dd_bps": -429.66926432351767,
+              "sharpe": -6.412655411657286,
+              "sortino": -10.1078863021923
+            },
+            "adaptive": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -1.8275428283532822,
+              "total_net_bps": -537.297591535865,
+              "win_rate": 0.3231292517006803,
+              "profit_factor": 0.33998620397121765,
+              "max_dd_bps": -537.4394137188783,
+              "sharpe": -7.464022520369289,
+              "sortino": -11.476406593313099
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 238,
+              "turnover_pct": 78.07758549987697,
+              "avg_net_bps": -5.82610856894807,
+              "total_net_bps": -1386.6138394096406,
+              "win_rate": 0.10084033613445378,
+              "profit_factor": 0.03709364385989792,
+              "max_dd_bps": -1386.6138394096397,
+              "sharpe": -19.93112672164201,
+              "sortino": -23.940299421657674
+            },
+            "classical": {
+              "trades": 248,
+              "turnover_pct": 81.35815631919954,
+              "avg_net_bps": -5.207254305218385,
+              "total_net_bps": -1291.3990676941594,
+              "win_rate": 0.125,
+              "profit_factor": 0.04888327230480351,
+              "max_dd_bps": -1291.3990676941587,
+              "sharpe": -19.35501763376705,
+              "sortino": -24.308339557498236
+            },
+            "adaptive": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -5.3095428283532815,
+              "total_net_bps": -1561.0055915358648,
+              "win_rate": 0.1054421768707483,
+              "profit_factor": 0.042672598146412326,
+              "max_dd_bps": -1561.0055915358657,
+              "sharpe": -21.685153764305195,
+              "sortino": -26.59824671207034
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 238,
+              "turnover_pct": 78.07758549987697,
+              "avg_net_bps": -10.15410856894807,
+              "total_net_bps": -2416.6778394096405,
+              "win_rate": 0.008403361344537815,
+              "profit_factor": 0.0022470735111105628,
+              "max_dd_bps": -2416.677839409642,
+              "sharpe": -34.73722163566823,
+              "sortino": -35.88732960068655
+            },
+            "classical": {
+              "trades": 248,
+              "turnover_pct": 81.35815631919954,
+              "avg_net_bps": -9.535254305218384,
+              "total_net_bps": -2364.7430676941594,
+              "win_rate": 0.008064516129032258,
+              "profit_factor": 0.0005642385899291147,
+              "max_dd_bps": -2364.74306769416,
+              "sharpe": -35.44190554223663,
+              "sortino": -36.16581603996798
+            },
+            "adaptive": {
+              "trades": 294,
+              "turnover_pct": 96.44878208808333,
+              "avg_net_bps": -9.637542828353283,
+              "total_net_bps": -2833.437591535865,
+              "win_rate": 0.006802721088435374,
+              "profit_factor": 0.0026748279366283637,
+              "max_dd_bps": -2833.437591535866,
+              "sharpe": -39.361505293241045,
+              "sortino": -40.694081754358635
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 126,
+              "turnover_pct": 41.335192323464284,
+              "avg_net_bps": 0.18816840952057204,
+              "total_net_bps": 23.70921959959208,
+              "win_rate": 0.5317460317460317,
+              "profit_factor": 1.1144947429058107,
+              "max_dd_bps": -24.87673377641156,
+              "sharpe": 0.47611445095392246,
+              "sortino": 0.7281826371186629
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 58.06610350200935,
+              "avg_net_bps": 0.11759088310469165,
+              "total_net_bps": 20.81358630953042,
+              "win_rate": 0.5310734463276836,
+              "profit_factor": 1.067733108499631,
+              "max_dd_bps": -37.09667554027232,
+              "sharpe": 0.3411845822475611,
+              "sortino": 0.5280830216337324
+            },
+            "adaptive": {
+              "trades": 278,
+              "turnover_pct": 91.19986877716723,
+              "avg_net_bps": 0.2826575346431192,
+              "total_net_bps": 78.57879463078714,
+              "win_rate": 0.5359712230215827,
+              "profit_factor": 1.1860594074099744,
+              "max_dd_bps": -50.59398559690651,
+              "sharpe": 1.1030411670168239,
+              "sortino": 1.7345598230264643
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 126,
+              "turnover_pct": 41.335192323464284,
+              "avg_net_bps": -2.001831590479428,
+              "total_net_bps": -252.23078040040795,
+              "win_rate": 0.3253968253968254,
+              "profit_factor": 0.3047814357761242,
+              "max_dd_bps": -254.5042023700215,
+              "sharpe": -5.065148560439577,
+              "sortino": -6.891759081978208
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 58.06610350200935,
+              "avg_net_bps": -2.0724091168953085,
+              "total_net_bps": -366.8164136904696,
+              "win_rate": 0.3163841807909605,
+              "profit_factor": 0.3118867897859544,
+              "max_dd_bps": -372.3858781988084,
+              "sharpe": -6.013000499064642,
+              "sortino": -8.32845010305979
+            },
+            "adaptive": {
+              "trades": 278,
+              "turnover_pct": 91.19986877716723,
+              "avg_net_bps": -1.9073424653568807,
+              "total_net_bps": -530.2412053692128,
+              "win_rate": 0.31654676258992803,
+              "profit_factor": 0.3233226861510327,
+              "max_dd_bps": -534.0481343663945,
+              "sharpe": -7.443202465995945,
+              "sortino": -10.632733754151664
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 126,
+              "turnover_pct": 41.335192323464284,
+              "avg_net_bps": -5.4838315904794275,
+              "total_net_bps": -690.9627804004078,
+              "win_rate": 0.1111111111111111,
+              "profit_factor": 0.040564846587795994,
+              "max_dd_bps": -690.962780400408,
+              "sharpe": -13.875503722846958,
+              "sortino": -16.57404983059144
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 58.06610350200935,
+              "avg_net_bps": -5.554409116895308,
+              "total_net_bps": -983.1304136904696,
+              "win_rate": 0.11299435028248588,
+              "profit_factor": 0.04061712113807069,
+              "max_dd_bps": -983.2430231814429,
+              "sharpe": -16.115864632913542,
+              "sortino": -19.118913598807236
+            },
+            "adaptive": {
+              "trades": 278,
+              "turnover_pct": 91.19986877716723,
+              "avg_net_bps": -5.389342465356881,
+              "total_net_bps": -1498.237205369213,
+              "win_rate": 0.10071942446043165,
+              "profit_factor": 0.037677824011541475,
+              "max_dd_bps": -1498.2372053692131,
+              "sharpe": -21.031339603050952,
+              "sortino": -24.895839111270718
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 126,
+              "turnover_pct": 41.335192323464284,
+              "avg_net_bps": -9.811831590479427,
+              "total_net_bps": -1236.2907804004078,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -1236.2907804004083,
+              "sharpe": -24.826456377326895,
+              "sortino": -24.826456377326895
+            },
+            "classical": {
+              "trades": 177,
+              "turnover_pct": 58.06610350200935,
+              "avg_net_bps": -9.882409116895309,
+              "total_net_bps": -1749.1864136904696,
+              "win_rate": 0.01694915254237288,
+              "profit_factor": 0.0016053587614516154,
+              "max_dd_bps": -1749.1864136904699,
+              "sharpe": -28.673359168036473,
+              "sortino": -29.914223276175353
+            },
+            "adaptive": {
+              "trades": 278,
+              "turnover_pct": 91.19986877716723,
+              "avg_net_bps": -9.71734246535688,
+              "total_net_bps": -2701.4212053692127,
+              "win_rate": 0.0035971223021582736,
+              "profit_factor": 0.001172424730746522,
+              "max_dd_bps": -2701.421205369216,
+              "sharpe": -37.920902362721854,
+              "sortino": -38.492213921185545
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 25,
+              "turnover_pct": 8.201427048306405,
+              "avg_net_bps": 0.0487012265316241,
+              "total_net_bps": 1.2175306632906024,
+              "win_rate": 0.48,
+              "profit_factor": 1.0289724753905625,
+              "max_dd_bps": -12.643179705772434,
+              "sharpe": 0.06068510671504607,
+              "sortino": 0.12492091736553433
+            },
+            "classical": {
+              "trades": 96,
+              "turnover_pct": 31.4934798654966,
+              "avg_net_bps": -0.1418374485020849,
+              "total_net_bps": -13.616395056200151,
+              "win_rate": 0.5416666666666666,
+              "profit_factor": 0.9209095608621242,
+              "max_dd_bps": -36.5661776472803,
+              "sharpe": -0.3073978382341176,
+              "sortino": -0.42389491887512165
+            },
+            "adaptive": {
+              "trades": 251,
+              "turnover_pct": 82.34232756499631,
+              "avg_net_bps": -0.028214512538890322,
+              "total_net_bps": -7.081842647261471,
+              "win_rate": 0.4900398406374502,
+              "profit_factor": 0.9840791423322159,
+              "max_dd_bps": -81.53396474215202,
+              "sharpe": -0.09889495681019524,
+              "sortino": -0.15539308807165284
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 25,
+              "turnover_pct": 8.201427048306405,
+              "avg_net_bps": -2.1412987734683764,
+              "total_net_bps": -53.532469336709404,
+              "win_rate": 0.32,
+              "profit_factor": 0.269604717223008,
+              "max_dd_bps": -54.277922417088035,
+              "sharpe": -2.6682068159483836,
+              "sortino": -4.003440578807151
+            },
+            "classical": {
+              "trades": 96,
+              "turnover_pct": 31.4934798654966,
+              "avg_net_bps": -2.331837448502085,
+              "total_net_bps": -223.85639505620014,
+              "win_rate": 0.28125,
+              "profit_factor": 0.24031622715150566,
+              "max_dd_bps": -226.41897873918168,
+              "sharpe": -5.0536850341915525,
+              "sortino": -6.316130421876515
+            },
+            "adaptive": {
+              "trades": 251,
+              "turnover_pct": 82.34232756499631,
+              "avg_net_bps": -2.21821451253889,
+              "total_net_bps": -556.7718426472615,
+              "win_rate": 0.30278884462151395,
+              "profit_factor": 0.2910882304929681,
+              "max_dd_bps": -556.9136648302746,
+              "sharpe": -7.775084829514822,
+              "sortino": -11.145149819336153
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 25,
+              "turnover_pct": 8.201427048306405,
+              "avg_net_bps": -5.623298773468377,
+              "total_net_bps": -140.5824693367094,
+              "win_rate": 0.08,
+              "profit_factor": 0.017705171313098924,
+              "max_dd_bps": -140.58246933670938,
+              "sharpe": -7.007020366046127,
+              "sortino": -7.836424596324624
+            },
+            "classical": {
+              "trades": 96,
+              "turnover_pct": 31.4934798654966,
+              "avg_net_bps": -5.813837448502085,
+              "total_net_bps": -558.1283950562001,
+              "win_rate": 0.07291666666666667,
+              "profit_factor": 0.029614071549295146,
+              "max_dd_bps": -558.1283950562002,
+              "sharpe": -12.600064950321132,
+              "sortino": -14.181700428107517
+            },
+            "adaptive": {
+              "trades": 251,
+              "turnover_pct": 82.34232756499631,
+              "avg_net_bps": -5.70021451253889,
+              "total_net_bps": -1430.7538426472615,
+              "win_rate": 0.10756972111553785,
+              "profit_factor": 0.03800234733863414,
+              "max_dd_bps": -1430.753842647262,
+              "sharpe": -19.97987621616209,
+              "sortino": -23.902675681114836
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 25,
+              "turnover_pct": 8.201427048306405,
+              "avg_net_bps": -9.951298773468375,
+              "total_net_bps": -248.7824693367094,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -248.78246933670943,
+              "sharpe": -12.400008604076866,
+              "sortino": -12.400008604076866
+            },
+            "classical": {
+              "trades": 96,
+              "turnover_pct": 31.4934798654966,
+              "avg_net_bps": -10.141837448502086,
+              "total_net_bps": -973.6163950562002,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -973.6163950562,
+              "sharpe": -21.97994211201236,
+              "sortino": -21.97994211201236
+            },
+            "adaptive": {
+              "trades": 251,
+              "turnover_pct": 82.34232756499631,
+              "avg_net_bps": -10.02821451253889,
+              "total_net_bps": -2517.0818426472615,
+              "win_rate": 0.01195219123505976,
+              "profit_factor": 0.00212546558016514,
+              "max_dd_bps": -2517.0818426472592,
+              "sharpe": -35.14999026596374,
+              "sortino": -36.50195036310747
+            }
+          }
+        }
+      }
+    },
+    "H180": {
+      "n_obs": 36399,
+      "oos_ic": {
+        "ridge": 0.008762533495821472,
+        "classical": -0.01284509769316609,
+        "adaptive": -0.0306063783938676
+      },
+      "grid": {
+        "tau_0.25bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 197,
+              "turnover_pct": 97.42025879831864,
+              "avg_net_bps": 0.11037793349781869,
+              "total_net_bps": 21.744452899070282,
+              "win_rate": 0.49746192893401014,
+              "profit_factor": 1.0543079903209216,
+              "max_dd_bps": -54.011215803535,
+              "sharpe": 0.28827998412363764,
+              "sortino": 0.42656039313156535
+            },
+            "classical": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -0.012897275112472606,
+              "total_net_bps": -2.514968646932158,
+              "win_rate": 0.49743589743589745,
+              "profit_factor": 0.9938619626724897,
+              "max_dd_bps": -97.95348313995581,
+              "sharpe": -0.033374312968189206,
+              "sortino": -0.048119293963351746
+            },
+            "adaptive": {
+              "trades": 201,
+              "turnover_pct": 99.39833511909669,
+              "avg_net_bps": 0.6215812898211235,
+              "total_net_bps": 124.93783925404583,
+              "win_rate": 0.5472636815920398,
+              "profit_factor": 1.3324266182601867,
+              "max_dd_bps": -38.86517173730949,
+              "sharpe": 1.5949548814226429,
+              "sortino": 2.6455360576668085
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 197,
+              "turnover_pct": 97.42025879831864,
+              "avg_net_bps": -2.079622066502181,
+              "total_net_bps": -409.6855471009297,
+              "win_rate": 0.3401015228426396,
+              "profit_factor": 0.3695731134668378,
+              "max_dd_bps": -415.8643569106298,
+              "sharpe": -5.431460775864799,
+              "sortino": -7.526126124904841
+            },
+            "classical": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -2.2028972751124725,
+              "total_net_bps": -429.56496864693213,
+              "win_rate": 0.3487179487179487,
+              "profit_factor": 0.34477216715127057,
+              "max_dd_bps": -432.26748749200726,
+              "sharpe": -5.700443113388771,
+              "sortino": -7.722247030929682
+            },
+            "adaptive": {
+              "trades": 201,
+              "turnover_pct": 99.39833511909669,
+              "avg_net_bps": -1.5684187101788762,
+              "total_net_bps": -315.25216074595414,
+              "win_rate": 0.3781094527363184,
+              "profit_factor": 0.4867928561676934,
+              "max_dd_bps": -316.0352340292949,
+              "sharpe": -4.024505111204833,
+              "sortino": -6.056935389164858
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 197,
+              "turnover_pct": 97.42025879831864,
+              "avg_net_bps": -5.5616220665021805,
+              "total_net_bps": -1095.6395471009296,
+              "win_rate": 0.16751269035532995,
+              "profit_factor": 0.06473374251378411,
+              "max_dd_bps": -1098.3363569106295,
+              "sharpe": -14.525587408869242,
+              "sortino": -17.938895305262523
+            },
+            "classical": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -5.684897275112473,
+              "total_net_bps": -1108.5549686469321,
+              "win_rate": 0.14871794871794872,
+              "profit_factor": 0.05598317228532804,
+              "max_dd_bps": -1108.554968646932,
+              "sharpe": -14.710823735792639,
+              "sortino": -17.574749713521207
+            },
+            "adaptive": {
+              "trades": 201,
+              "turnover_pct": 99.39833511909669,
+              "avg_net_bps": -5.050418710178876,
+              "total_net_bps": -1015.1341607459541,
+              "win_rate": 0.1890547263681592,
+              "profit_factor": 0.09348228005123008,
+              "max_dd_bps": -1015.1341607459539,
+              "sharpe": -12.959189903135826,
+              "sortino": -16.748731779609972
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 197,
+              "turnover_pct": 97.42025879831864,
+              "avg_net_bps": -9.88962206650218,
+              "total_net_bps": -1948.2555471009296,
+              "win_rate": 0.030456852791878174,
+              "profit_factor": 0.004482868672998564,
+              "max_dd_bps": -1948.255547100928,
+              "sharpe": -25.82925773271853,
+              "sortino": -27.445713979600274
+            },
+            "classical": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -10.012897275112472,
+              "total_net_bps": -1952.5149686469322,
+              "win_rate": 0.02564102564102564,
+              "profit_factor": 0.0045384171474649425,
+              "max_dd_bps": -1952.5149686469315,
+              "sharpe": -25.91040079890692,
+              "sortino": -27.38835094426519
+            },
+            "adaptive": {
+              "trades": 201,
+              "turnover_pct": 99.39833511909669,
+              "avg_net_bps": -9.378418710178876,
+              "total_net_bps": -1885.062160745954,
+              "win_rate": 0.04477611940298507,
+              "profit_factor": 0.010548908804693356,
+              "max_dd_bps": -1885.0621607459545,
+              "sharpe": -24.064679788109213,
+              "sortino": -26.643926123126136
+            }
+          }
+        },
+        "tau_0.5bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 167,
+              "turnover_pct": 82.5846863924833,
+              "avg_net_bps": 0.0772396922663981,
+              "total_net_bps": 12.899028608488482,
+              "win_rate": 0.48502994011976047,
+              "profit_factor": 1.0375010963095372,
+              "max_dd_bps": -74.73624936510129,
+              "sharpe": 0.17909008928563144,
+              "sortino": 0.27180813063421694
+            },
+            "classical": {
+              "trades": 165,
+              "turnover_pct": 81.59564823209429,
+              "avg_net_bps": -0.04142110209489853,
+              "total_net_bps": -6.834481845658257,
+              "win_rate": 0.4727272727272727,
+              "profit_factor": 0.9808553622324571,
+              "max_dd_bps": -112.57430299234045,
+              "sharpe": -0.09513020772499943,
+              "sortino": -0.14466664626887665
+            },
+            "adaptive": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -0.3151619118144043,
+              "total_net_bps": -61.45657280380883,
+              "win_rate": 0.4564102564102564,
+              "profit_factor": 0.8608760665949252,
+              "max_dd_bps": -117.6078287933572,
+              "sharpe": -0.8204153952270098,
+              "sortino": -1.3154776869266183
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 167,
+              "turnover_pct": 82.5846863924833,
+              "avg_net_bps": -2.112760307733602,
+              "total_net_bps": -352.8309713915115,
+              "win_rate": 0.32335329341317365,
+              "profit_factor": 0.37538708796410614,
+              "max_dd_bps": -362.9738657848247,
+              "sharpe": -4.898704552655951,
+              "sortino": -7.080106783017858
+            },
+            "classical": {
+              "trades": 165,
+              "turnover_pct": 81.59564823209429,
+              "avg_net_bps": -2.2314211020948984,
+              "total_net_bps": -368.18448184565824,
+              "win_rate": 0.3090909090909091,
+              "profit_factor": 0.35791075485730167,
+              "max_dd_bps": -378.55752216435985,
+              "sharpe": -5.124816632785319,
+              "sortino": -7.259677989000755
+            },
+            "adaptive": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -2.5051619118144037,
+              "total_net_bps": -488.5065728038087,
+              "win_rate": 0.31794871794871793,
+              "profit_factor": 0.3062672512099925,
+              "max_dd_bps": -490.9907411275071,
+              "sharpe": -6.5213254614320135,
+              "sortino": -9.505338108312918
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 167,
+              "turnover_pct": 82.5846863924833,
+              "avg_net_bps": -5.594760307733602,
+              "total_net_bps": -934.3249713915116,
+              "win_rate": 0.15568862275449102,
+              "profit_factor": 0.07596747691794309,
+              "max_dd_bps": -937.9988015808423,
+              "sharpe": -12.972166170574026,
+              "sortino": -16.56036498394173
+            },
+            "classical": {
+              "trades": 165,
+              "turnover_pct": 81.59564823209429,
+              "avg_net_bps": -5.713421102094898,
+              "total_net_bps": -942.7144818456582,
+              "win_rate": 0.1393939393939394,
+              "profit_factor": 0.07092014379521254,
+              "max_dd_bps": -946.3883120349892,
+              "sharpe": -13.121788382584421,
+              "sortino": -16.272134347710523
+            },
+            "adaptive": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -5.987161911814404,
+              "total_net_bps": -1167.4965728038087,
+              "win_rate": 0.12307692307692308,
+              "profit_factor": 0.058245065299820396,
+              "max_dd_bps": -1167.4965728038092,
+              "sharpe": -15.585512151169834,
+              "sortino": -19.219264097829925
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 167,
+              "turnover_pct": 82.5846863924833,
+              "avg_net_bps": -9.9227603077336,
+              "total_net_bps": -1657.1009713915114,
+              "win_rate": 0.03592814371257485,
+              "profit_factor": 0.009776867332117424,
+              "max_dd_bps": -1657.1009713915116,
+              "sharpe": -23.007186814557205,
+              "sortino": -25.37917864828955
+            },
+            "classical": {
+              "trades": 165,
+              "turnover_pct": 81.59564823209429,
+              "avg_net_bps": -10.041421102094898,
+              "total_net_bps": -1656.834481845658,
+              "win_rate": 0.030303030303030304,
+              "profit_factor": 0.009036272519019936,
+              "max_dd_bps": -1656.8344818456585,
+              "sharpe": -23.06173488836573,
+              "sortino": -25.04253364378744
+            },
+            "adaptive": {
+              "trades": 195,
+              "turnover_pct": 96.43122063792961,
+              "avg_net_bps": -10.315161911814403,
+              "total_net_bps": -2011.4565728038087,
+              "win_rate": 0.03076923076923077,
+              "profit_factor": 0.0074282563618833794,
+              "max_dd_bps": -2011.4565728038085,
+              "sharpe": -26.85196820894849,
+              "sortino": -29.2760538523206
+            }
+          }
+        },
+        "tau_0.75bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 94,
+              "turnover_pct": 46.484793538284016,
+              "avg_net_bps": 0.9918089303079448,
+              "total_net_bps": 93.23003944894681,
+              "win_rate": 0.5425531914893617,
+              "profit_factor": 1.5993763431613475,
+              "max_dd_bps": -33.263148661643186,
+              "sharpe": 1.7742255030226841,
+              "sortino": 3.0166714441852953
+            },
+            "classical": {
+              "trades": 106,
+              "turnover_pct": 52.41902250061815,
+              "avg_net_bps": 0.10511009587450458,
+              "total_net_bps": 11.141670162697485,
+              "win_rate": 0.4716981132075472,
+              "profit_factor": 1.054060585120137,
+              "max_dd_bps": -50.7922549329243,
+              "sharpe": 0.21143021377077612,
+              "sortino": 0.3448624620478961
+            },
+            "adaptive": {
+              "trades": 181,
+              "turnover_pct": 89.50795351520647,
+              "avg_net_bps": 0.26013899661528267,
+              "total_net_bps": 47.085158387366164,
+              "win_rate": 0.49171270718232046,
+              "profit_factor": 1.1289748586517794,
+              "max_dd_bps": -46.69751982943656,
+              "sharpe": 0.6400734623162817,
+              "sortino": 1.0900715523796942
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 94,
+              "turnover_pct": 46.484793538284016,
+              "avg_net_bps": -1.1981910696920552,
+              "total_net_bps": -112.62996055105319,
+              "win_rate": 0.39361702127659576,
+              "profit_factor": 0.5758258977539702,
+              "max_dd_bps": -123.28226081968221,
+              "sharpe": -2.143418039885586,
+              "sortino": -3.37421135669917
+            },
+            "classical": {
+              "trades": 106,
+              "turnover_pct": 52.41902250061815,
+              "avg_net_bps": -2.0848899041254954,
+              "total_net_bps": -220.9983298373025,
+              "win_rate": 0.33962264150943394,
+              "profit_factor": 0.35819388961734255,
+              "max_dd_bps": -223.98053555316443,
+              "sharpe": -4.193780953678195,
+              "sortino": -6.2982761790190915
+            },
+            "adaptive": {
+              "trades": 181,
+              "turnover_pct": 89.50795351520647,
+              "avg_net_bps": -1.9298610033847172,
+              "total_net_bps": -349.3048416126338,
+              "win_rate": 0.3314917127071823,
+              "profit_factor": 0.4210238610050002,
+              "max_dd_bps": -356.33048748942826,
+              "sharpe": -4.748433838439203,
+              "sortino": -7.407697371374341
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 94,
+              "turnover_pct": 46.484793538284016,
+              "avg_net_bps": -4.680191069692055,
+              "total_net_bps": -439.9379605510531,
+              "win_rate": 0.1702127659574468,
+              "profit_factor": 0.10753928846716947,
+              "max_dd_bps": -439.93796055105327,
+              "sharpe": -8.372292385276724,
+              "sortino": -10.703023628716343
+            },
+            "classical": {
+              "trades": 106,
+              "turnover_pct": 52.41902250061815,
+              "avg_net_bps": -5.566889904125496,
+              "total_net_bps": -590.0903298373025,
+              "win_rate": 0.14150943396226415,
+              "profit_factor": 0.06093213490656933,
+              "max_dd_bps": -590.0903298373023,
+              "sharpe": -11.197865558727202,
+              "sortino": -14.033629286627624
+            },
+            "adaptive": {
+              "trades": 181,
+              "turnover_pct": 89.50795351520647,
+              "avg_net_bps": -5.411861003384717,
+              "total_net_bps": -979.5468416126339,
+              "win_rate": 0.19889502762430938,
+              "profit_factor": 0.08814653378660657,
+              "max_dd_bps": -981.8999704169088,
+              "sharpe": -13.315914396078746,
+              "sortino": -18.157736765084234
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 94,
+              "turnover_pct": 46.484793538284016,
+              "avg_net_bps": -9.008191069692053,
+              "total_net_bps": -846.769960551053,
+              "win_rate": 0.05319148936170213,
+              "profit_factor": 0.015216714234529315,
+              "max_dd_bps": -846.7699605510531,
+              "sharpe": -16.114557797928317,
+              "sortino": -18.26790959583993
+            },
+            "classical": {
+              "trades": 106,
+              "turnover_pct": 52.41902250061815,
+              "avg_net_bps": -9.894889904125495,
+              "total_net_bps": -1048.8583298373026,
+              "win_rate": 0.02830188679245283,
+              "profit_factor": 0.008189375021740029,
+              "max_dd_bps": -1048.8583298373028,
+              "sharpe": -19.90368927229759,
+              "sortino": -21.728184769823073
+            },
+            "adaptive": {
+              "trades": 181,
+              "turnover_pct": 89.50795351520647,
+              "avg_net_bps": -9.739861003384718,
+              "total_net_bps": -1762.9148416126338,
+              "win_rate": 0.027624309392265192,
+              "profit_factor": 0.006754693121749711,
+              "max_dd_bps": -1762.9148416126343,
+              "sharpe": -23.96498270551698,
+              "sortino": -25.50426028082033
+            }
+          }
+        },
+        "tau_1.0bps": {
+          "gross_0bps": {
+            "ridge": {
+              "trades": 20,
+              "turnover_pct": 9.890381603890216,
+              "avg_net_bps": 0.06289862715582831,
+              "total_net_bps": 1.257972543116566,
+              "win_rate": 0.5,
+              "profit_factor": 1.0281172175781546,
+              "max_dd_bps": -23.273664000348205,
+              "sharpe": 0.05405062253625197,
+              "sortino": 0.10595797868266564
+            },
+            "classical": {
+              "trades": 60,
+              "turnover_pct": 29.67114481167065,
+              "avg_net_bps": -0.3751003102637314,
+              "total_net_bps": -22.506018615823884,
+              "win_rate": 0.48333333333333334,
+              "profit_factor": 0.8377603877538304,
+              "max_dd_bps": -53.41776676374211,
+              "sharpe": -0.56591938876683,
+              "sortino": -0.9399916443192318
+            },
+            "adaptive": {
+              "trades": 163,
+              "turnover_pct": 80.60661007170526,
+              "avg_net_bps": -0.20823187750073888,
+              "total_net_bps": -33.94179603262044,
+              "win_rate": 0.48466257668711654,
+              "profit_factor": 0.9054403958769769,
+              "max_dd_bps": -106.46093268861652,
+              "sharpe": -0.4877771209941437,
+              "sortino": -0.7225137534046204
+            }
+          },
+          "prop_fo_2.19bps": {
+            "ridge": {
+              "trades": 20,
+              "turnover_pct": 9.890381603890216,
+              "avg_net_bps": -2.1271013728441717,
+              "total_net_bps": -42.54202745688343,
+              "win_rate": 0.4,
+              "profit_factor": 0.3764131373571597,
+              "max_dd_bps": -43.093079671011814,
+              "sharpe": -1.8278801716150055,
+              "sortino": -2.8690814746978153
+            },
+            "classical": {
+              "trades": 60,
+              "turnover_pct": 29.67114481167065,
+              "avg_net_bps": -2.565100310263731,
+              "total_net_bps": -153.90601861582385,
+              "win_rate": 0.31666666666666665,
+              "profit_factor": 0.28418120410660874,
+              "max_dd_bps": -157.58504123461478,
+              "sharpe": -3.870004796022202,
+              "sortino": -5.381756469562615
+            },
+            "adaptive": {
+              "trades": 163,
+              "turnover_pct": 80.60661007170526,
+              "avg_net_bps": -2.3982318775007387,
+              "total_net_bps": -390.91179603262043,
+              "win_rate": 0.3006134969325153,
+              "profit_factor": 0.3191553840458786,
+              "max_dd_bps": -399.5341466796696,
+              "sharpe": -5.617788470833624,
+              "sortino": -7.708410988202682
+            }
+          },
+          "stt_nov2026_5.67bps": {
+            "ridge": {
+              "trades": 20,
+              "turnover_pct": 9.890381603890216,
+              "avg_net_bps": -5.609101372844171,
+              "total_net_bps": -112.18202745688343,
+              "win_rate": 0.15,
+              "profit_factor": 0.027838742594943313,
+              "max_dd_bps": -112.18202745688343,
+              "sharpe": -4.82006420140253,
+              "sortino": -5.312011029051907
+            },
+            "classical": {
+              "trades": 60,
+              "turnover_pct": 29.67114481167065,
+              "avg_net_bps": -6.047100310263731,
+              "total_net_bps": -362.82601861582384,
+              "win_rate": 0.15,
+              "profit_factor": 0.036170834535163184,
+              "max_dd_bps": -362.8260186158238,
+              "sharpe": -9.123349722078462,
+              "sortino": -10.858585529904527
+            },
+            "adaptive": {
+              "trades": 163,
+              "turnover_pct": 80.60661007170526,
+              "avg_net_bps": -5.880231877500739,
+              "total_net_bps": -958.4777960326205,
+              "win_rate": 0.15950920245398773,
+              "profit_factor": 0.055623301799945374,
+              "max_dd_bps": -960.6586827346191,
+              "sharpe": -13.774272269984797,
+              "sortino": -17.016384024587087
+            }
+          },
+          "stress_10bps": {
+            "ridge": {
+              "trades": 20,
+              "turnover_pct": 9.890381603890216,
+              "avg_net_bps": -9.93710137284417,
+              "total_net_bps": -198.7420274568834,
+              "win_rate": 0.0,
+              "profit_factor": 0.0,
+              "max_dd_bps": -198.7420274568834,
+              "sharpe": -8.539240674958073,
+              "sortino": -8.539240674958073
+            },
+            "classical": {
+              "trades": 60,
+              "turnover_pct": 29.67114481167065,
+              "avg_net_bps": -10.375100310263731,
+              "total_net_bps": -622.5060186158239,
+              "win_rate": 0.016666666666666666,
+              "profit_factor": 0.0013311226788189818,
+              "max_dd_bps": -622.506018615824,
+              "sharpe": -15.653067367101864,
+              "sortino": -16.199021603151593
+            },
+            "adaptive": {
+              "trades": 163,
+              "turnover_pct": 80.60661007170526,
+              "avg_net_bps": -10.208231877500738,
+              "total_net_bps": -1663.9417960326205,
+              "win_rate": 0.024539877300613498,
+              "profit_factor": 0.006366915783616088,
+              "max_dd_bps": -1663.94179603262,
+              "sharpe": -23.912486480991767,
+              "sortino": -25.573863952347526
+            }
+          }
+        }
+      }
+    }
+  }
+}

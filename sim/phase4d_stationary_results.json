@@ -1,0 +1,806 @@
+{
+  "metadata": {
+    "feature_names": [
+      "obi",
+      "wobi",
+      "mid_ret_bps",
+      "spread_bps",
+      "microprice_bias_bps",
+      "momentum_bps"
+    ],
+    "train_sequences": 18307,
+    "val_sequences": 4545,
+    "test_sequences": 21019,
+    "train_class_counts": [
+      7934,
+      2260,
+      8113
+    ],
+    "class_weights": [
+      0.7691370248794556,
+      2.7001473903656006,
+      0.752167284488678
+    ],
+    "seq_len": 32,
+    "horizon_steps": 5,
+    "neutral_threshold": 5e-06
+  },
+  "zero_baseline": {
+    "train": {
+      "regression": {
+        "mae": 7.623501235720779e-05,
+        "rmse": 0.00011078186006079116,
+        "r2": -1.9204380369508556e-05,
+        "mean_prediction_bias": 4.854724980993499e-07,
+        "dir_acc": 0.0,
+        "nonzero_dir_acc": null,
+        "directional_coverage": 0.0
+      },
+      "classification": {
+        "accuracy": 0.1234500464303272,
+        "macro_f1": 0.07325651123968817,
+        "per_class_precision": [
+          0.0,
+          0.1234500464303272,
+          0.0
+        ],
+        "per_class_recall": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "actual_class_counts": [
+          7934,
+          2260,
+          8113
+        ],
+        "pred_class_counts": [
+          0,
+          18307,
+          0
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            7934,
+            0
+          ],
+          [
+            0,
+            2260,
+            0
+          ],
+          [
+            0,
+            8113,
+            0
+          ]
+        ]
+      }
+    },
+    "val": {
+      "regression": {
+        "mae": 4.990156117843085e-05,
+        "rmse": 7.73556037119197e-05,
+        "r2": -0.0046074700298366356,
+        "mean_prediction_bias": -5.2387157895361125e-06,
+        "dir_acc": 0.0,
+        "nonzero_dir_acc": null,
+        "directional_coverage": 0.0
+      },
+      "classification": {
+        "accuracy": 0.18987898789878987,
+        "macro_f1": 0.10638560157790927,
+        "per_class_precision": [
+          0.0,
+          0.18987898789878987,
+          0.0
+        ],
+        "per_class_recall": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "actual_class_counts": [
+          1750,
+          863,
+          1932
+        ],
+        "pred_class_counts": [
+          0,
+          4545,
+          0
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1750,
+            0
+          ],
+          [
+            0,
+            863,
+            0
+          ],
+          [
+            0,
+            1932,
+            0
+          ]
+        ]
+      }
+    },
+    "test": {
+      "regression": {
+        "mae": 6.461541053728744e-05,
+        "rmse": 9.565709703576395e-05,
+        "r2": -0.0005436086356269687,
+        "mean_prediction_bias": 2.2296790820618713e-06,
+        "dir_acc": 0.0,
+        "nonzero_dir_acc": null,
+        "directional_coverage": 0.0
+      },
+      "classification": {
+        "accuracy": 0.13968314382225605,
+        "macro_f1": 0.08170875947957977,
+        "per_class_precision": [
+          0.0,
+          0.13968314382225605,
+          0.0
+        ],
+        "per_class_recall": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "actual_class_counts": [
+          9566,
+          2936,
+          8517
+        ],
+        "pred_class_counts": [
+          0,
+          21019,
+          0
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            9566,
+            0
+          ],
+          [
+            0,
+            2936,
+            0
+          ],
+          [
+            0,
+            8517,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "linear_baseline": {
+    "train": {
+      "regression": {
+        "mae": 7.655644576800528e-05,
+        "rmse": 0.00011013682113555989,
+        "r2": 0.011592324315846558,
+        "mean_prediction_bias": 4.5621432728449534e-12,
+        "dir_acc": 0.5405294117647059,
+        "nonzero_dir_acc": 0.5405294117647059,
+        "directional_coverage": 1.0
+      },
+      "classification": {
+        "accuracy": 0.3476812148358551,
+        "macro_f1": 0.3362105516900793,
+        "per_class_precision": [
+          0.4791306020388536,
+          0.14621758887997863,
+          0.4941343761109136
+        ],
+        "per_class_recall": [
+          0.3139652130073103,
+          0.484070796460177,
+          0.3426599285097991
+        ],
+        "actual_class_counts": [
+          7934,
+          2260,
+          8113
+        ],
+        "pred_class_counts": [
+          5199,
+          7482,
+          5626
+        ],
+        "confusion_matrix": [
+          [
+            2491,
+            3169,
+            2274
+          ],
+          [
+            594,
+            1094,
+            572
+          ],
+          [
+            2114,
+            3219,
+            2780
+          ]
+        ]
+      }
+    },
+    "val": {
+      "regression": {
+        "mae": 5.0673322457686753e-05,
+        "rmse": 7.70862134154368e-05,
+        "r2": 0.0023774219538852392,
+        "mean_prediction_bias": -8.857642915290097e-06,
+        "dir_acc": 0.5522098105876639,
+        "nonzero_dir_acc": 0.5522098105876639,
+        "directional_coverage": 1.0
+      },
+      "classification": {
+        "accuracy": 0.33223322332233224,
+        "macro_f1": 0.32767429656947983,
+        "per_class_precision": [
+          0.4110910186859554,
+          0.19533231861998984,
+          0.48415300546448087
+        ],
+        "per_class_recall": [
+          0.38971428571428574,
+          0.4461181923522596,
+          0.229296066252588
+        ],
+        "actual_class_counts": [
+          1750,
+          863,
+          1932
+        ],
+        "pred_class_counts": [
+          1659,
+          1971,
+          915
+        ],
+        "confusion_matrix": [
+          [
+            682,
+            747,
+            321
+          ],
+          [
+            327,
+            385,
+            151
+          ],
+          [
+            650,
+            839,
+            443
+          ]
+        ]
+      }
+    },
+    "test": {
+      "regression": {
+        "mae": 6.548361625614621e-05,
+        "rmse": 9.570120935234401e-05,
+        "r2": -0.0014666237494351808,
+        "mean_prediction_bias": 3.6690301060579405e-06,
+        "dir_acc": 0.519581032970435,
+        "nonzero_dir_acc": 0.519581032970435,
+        "directional_coverage": 1.0
+      },
+      "classification": {
+        "accuracy": 0.31771254579190256,
+        "macro_f1": 0.3156466640660856,
+        "per_class_precision": [
+          0.4834926151172893,
+          0.15099933059194798,
+          0.48220879489761664
+        ],
+        "per_class_recall": [
+          0.23269914279740747,
+          0.5378065395095368,
+          0.3373253493013972
+        ],
+        "actual_class_counts": [
+          9566,
+          2936,
+          8517
+        ],
+        "pred_class_counts": [
+          4604,
+          10457,
+          5958
+        ],
+        "confusion_matrix": [
+          [
+            2226,
+            5077,
+            2263
+          ],
+          [
+            535,
+            1579,
+            822
+          ],
+          [
+            1843,
+            3801,
+            2873
+          ]
+        ]
+      }
+    }
+  },
+  "classical_ssm": {
+    "best_epoch": 6,
+    "best_val_loss": 0.8565551042556763,
+    "ckpt_path": "C:\\Users\\Mokau\\Desktop\\quant\\fpga_quant_project\\sim\\models_stationary\\classical_ssm_L32_d16_s42.pt",
+    "footprint": {
+      "total_params": 564,
+      "trainable_params": 564,
+      "memory_kb": 2.203125
+    },
+    "inference_test": {
+      "num_samples": 21019,
+      "batch_latency_ms": 35.097515000234125,
+      "per_sample_latency_us": 1.669799467159909,
+      "throughput_samples_per_sec": 598874.3077639481
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.7534073712154161,
+        "val_loss": 0.8957579731941223
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.519871900927762,
+        "val_loss": 0.9124448299407959
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.5075583851773064,
+        "val_loss": 0.870913028717041
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.4990740541407181,
+        "val_loss": 0.8663116693496704
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.4925912266680887,
+        "val_loss": 0.8997833132743835
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.488360755062119,
+        "val_loss": 0.8565551042556763
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.4858091264131283,
+        "val_loss": 0.8589332103729248
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.485241024779513,
+        "val_loss": 0.8632338047027588
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.4880684220224998,
+        "val_loss": 0.876185417175293
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.4836646317328683,
+        "val_loss": 0.8575375080108643
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.4851278943302344,
+        "val_loss": 0.8603118658065796
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.481227720617929,
+        "val_loss": 0.864474892616272
+      }
+    ],
+    "splits": {
+      "train": {
+        "regression": {
+          "mae": 7.631472952037513e-05,
+          "rmse": 0.00011017225123615306,
+          "r2": 0.01095629695028777,
+          "mean_prediction_bias": 5.505038191436009e-06,
+          "dir_acc": 0.5504705882352942,
+          "nonzero_dir_acc": 0.5504705882352942,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.40066641175506634,
+          "macro_f1": 0.3763566973100871,
+          "per_class_precision": [
+            0.500931387767774,
+            0.1622088006902502,
+            0.5219110378912686
+          ],
+          "per_class_recall": [
+            0.4067305268464835,
+            0.415929203539823,
+            0.3904844077406631
+          ],
+          "actual_class_counts": [
+            7934,
+            2260,
+            8113
+          ],
+          "pred_class_counts": [
+            6442,
+            5795,
+            6070
+          ],
+          "confusion_matrix": [
+            [
+              3227,
+              2384,
+              2323
+            ],
+            [
+              741,
+              940,
+              579
+            ],
+            [
+              2474,
+              2471,
+              3168
+            ]
+          ]
+        }
+      },
+      "val": {
+        "regression": {
+          "mae": 5.039925614386028e-05,
+          "rmse": 7.638717485313558e-05,
+          "r2": 0.02038880485061778,
+          "mean_prediction_bias": -6.746421062504114e-07,
+          "dir_acc": 0.5655658086449733,
+          "nonzero_dir_acc": 0.5655658086449733,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.38745874587458745,
+          "macro_f1": 0.37856492374322354,
+          "per_class_precision": [
+            0.4448932487016734,
+            0.22353673723536738,
+            0.5232172470978441
+          ],
+          "per_class_recall": [
+            0.44057142857142856,
+            0.4159907300115875,
+            0.32660455486542445
+          ],
+          "actual_class_counts": [
+            1750,
+            863,
+            1932
+          ],
+          "pred_class_counts": [
+            1733,
+            1606,
+            1206
+          ],
+          "confusion_matrix": [
+            [
+              771,
+              595,
+              384
+            ],
+            [
+              313,
+              359,
+              191
+            ],
+            [
+              649,
+              652,
+              631
+            ]
+          ]
+        }
+      },
+      "test": {
+        "regression": {
+          "mae": 6.533028590579422e-05,
+          "rmse": 9.534961105183208e-05,
+          "r2": 0.005878469307801226,
+          "mean_prediction_bias": 6.807891328832108e-06,
+          "dir_acc": 0.5323770703266085,
+          "nonzero_dir_acc": 0.5323770703266085,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.3562491079499501,
+          "macro_f1": 0.3483702855862619,
+          "per_class_precision": [
+            0.49413931681178835,
+            0.16150118336526542,
+            0.502753482345319
+          ],
+          "per_class_recall": [
+            0.3084883964039306,
+            0.4880790190735695,
+            0.36444757543736056
+          ],
+          "actual_class_counts": [
+            9566,
+            2936,
+            8517
+          ],
+          "pred_class_counts": [
+            5972,
+            8873,
+            6174
+          ],
+          "confusion_matrix": [
+            [
+              2951,
+              4278,
+              2337
+            ],
+            [
+              770,
+              1433,
+              733
+            ],
+            [
+              2251,
+              3162,
+              3104
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "adaptive_ssm": {
+    "best_epoch": 4,
+    "best_val_loss": 0.8562642335891724,
+    "ckpt_path": "C:\\Users\\Mokau\\Desktop\\quant\\fpga_quant_project\\sim\\models_stationary\\adaptive_ssm_L32_d16_s42.pt",
+    "footprint": {
+      "total_params": 2740,
+      "trainable_params": 2740,
+      "memory_kb": 10.703125
+    },
+    "inference_test": {
+      "num_samples": 21019,
+      "batch_latency_ms": 187.69512500002747,
+      "per_sample_latency_us": 8.929783767069198,
+      "throughput_samples_per_sec": 111984.79449051713
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.5685726508442028,
+        "val_loss": 0.8878082633018494
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.5017202093879014,
+        "val_loss": 0.8608404397964478
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.4890580874968313,
+        "val_loss": 0.8601158857345581
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.4832473196662703,
+        "val_loss": 0.8562642335891724
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.4707413307535737,
+        "val_loss": 0.8689138889312744
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.464398364865253,
+        "val_loss": 0.8655003905296326
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.4599009624709787,
+        "val_loss": 0.8566733002662659
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.4525721294417453,
+        "val_loss": 0.8722511529922485
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.446354810274845,
+        "val_loss": 0.8702844381332397
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.4376317062220088,
+        "val_loss": 0.8563510179519653
+      }
+    ],
+    "splits": {
+      "train": {
+        "regression": {
+          "mae": 7.652720168162318e-05,
+          "rmse": 0.00010952203268239681,
+          "r2": 0.022596194287180404,
+          "mean_prediction_bias": 5.448009914510429e-06,
+          "dir_acc": 0.5577647058823529,
+          "nonzero_dir_acc": 0.5577647058823529,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.36439613262686404,
+          "macro_f1": 0.3492449783539466,
+          "per_class_precision": [
+            0.5070606126439279,
+            0.15483870967741936,
+            0.49178582293885004
+          ],
+          "per_class_recall": [
+            0.2941769599193345,
+            0.48849557522123893,
+            0.39849624060150374
+          ],
+          "actual_class_counts": [
+            7934,
+            2260,
+            8113
+          ],
+          "pred_class_counts": [
+            4603,
+            7130,
+            6574
+          ],
+          "confusion_matrix": [
+            [
+              2334,
+              2907,
+              2693
+            ],
+            [
+              508,
+              1104,
+              648
+            ],
+            [
+              1761,
+              3119,
+              3233
+            ]
+          ]
+        }
+      },
+      "val": {
+        "regression": {
+          "mae": 5.098007154534246e-05,
+          "rmse": 7.653894917204499e-05,
+          "r2": 0.016492142123685327,
+          "mean_prediction_bias": -1.1779322241894654e-06,
+          "dir_acc": 0.5573093734822729,
+          "nonzero_dir_acc": 0.5573093734822729,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.34675467546754674,
+          "macro_f1": 0.3471172756463115,
+          "per_class_precision": [
+            0.443796835970025,
+            0.21450962830273176,
+            0.5076507650765076
+          ],
+          "per_class_recall": [
+            0.30457142857142855,
+            0.5550405561993047,
+            0.2919254658385093
+          ],
+          "actual_class_counts": [
+            1750,
+            863,
+            1932
+          ],
+          "pred_class_counts": [
+            1201,
+            2233,
+            1111
+          ],
+          "confusion_matrix": [
+            [
+              533,
+              834,
+              383
+            ],
+            [
+              220,
+              479,
+              164
+            ],
+            [
+              448,
+              920,
+              564
+            ]
+          ]
+        }
+      },
+      "test": {
+        "regression": {
+          "mae": 6.644112456843061e-05,
+          "rmse": 9.592662678063254e-05,
+          "r2": -0.00618994750114199,
+          "mean_prediction_bias": 8.415040434605935e-06,
+          "dir_acc": 0.5246891285279397,
+          "nonzero_dir_acc": 0.5246891285279397,
+          "directional_coverage": 1.0
+        },
+        "classification": {
+          "accuracy": 0.316856177743946,
+          "macro_f1": 0.3136454156586916,
+          "per_class_precision": [
+            0.4990767607491427,
+            0.15599480326651818,
+            0.47845629262244266
+          ],
+          "per_class_recall": [
+            0.19778381768764375,
+            0.5725476839237057,
+            0.3624515674533286
+          ],
+          "actual_class_counts": [
+            9566,
+            2936,
+            8517
+          ],
+          "pred_class_counts": [
+            3791,
+            10776,
+            6452
+          ],
+          "confusion_matrix": [
+            [
+              1892,
+              5160,
+              2514
+            ],
+            [
+              404,
+              1681,
+              851
+            ],
+            [
+              1495,
+              3935,
+              3087
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

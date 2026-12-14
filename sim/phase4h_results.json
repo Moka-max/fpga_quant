@@ -1,0 +1,244 @@
+{
+  "nifty_latency_stress": {
+    "cancel_delay_0": {
+      "per_session": {
+        "2026-12-02": {
+          "placed": 2280,
+          "filled": 769,
+          "cancelled": 1510,
+          "fill_rate": 0.33728070175438596,
+          "round_trips": 384,
+          "net_pnl_bps": -490.91473352810533,
+          "avg_net_bps": -1.278423785229441,
+          "markout_t1_bps": 0.4261444129320359,
+          "markout_t5_bps": 0.45004705658978866,
+          "markout_t10_bps": 0.5153061649036245,
+          "missed_t5_bps": 0.05679676158724196
+        },
+        "2026-12-04": {
+          "placed": 1228,
+          "filled": 388,
+          "cancelled": 840,
+          "fill_rate": 0.31596091205211724,
+          "round_trips": 194,
+          "net_pnl_bps": -81.33608549103022,
+          "avg_net_bps": -0.41925817263417636,
+          "markout_t1_bps": 0.7042750564460437,
+          "markout_t5_bps": 0.7785161040095063,
+          "markout_t10_bps": 0.8724674862478722,
+          "missed_t5_bps": 0.044841039617277034
+        },
+        "2026-12-08": {
+          "placed": 679,
+          "filled": 216,
+          "cancelled": 463,
+          "fill_rate": 0.3181148748159057,
+          "round_trips": 108,
+          "net_pnl_bps": -92.70905653371217,
+          "avg_net_bps": -0.8584171901269646,
+          "markout_t1_bps": 0.3901032213459942,
+          "markout_t5_bps": 0.35419689113701086,
+          "markout_t10_bps": 0.3386927002505958,
+          "missed_t5_bps": 0.016037840163085872
+        }
+      },
+      "pooled_bootstrap_2.19bps": {
+        "mean": -0.969329264654297,
+        "ci95_low": -1.22527012641853,
+        "ci95_high": -0.6807117527666698
+      }
+    },
+    "cancel_delay_1": {
+      "per_session": {
+        "2026-12-02": {
+          "placed": 2051,
+          "filled": 789,
+          "cancelled": 1261,
+          "fill_rate": 0.3846903949293028,
+          "round_trips": 394,
+          "net_pnl_bps": -510.1207946957571,
+          "avg_net_bps": -1.2947228291770485,
+          "markout_t1_bps": 0.46736821421948505,
+          "markout_t5_bps": 0.49576043953486665,
+          "markout_t10_bps": 0.5121345148139766,
+          "missed_t5_bps": 0.06694764563988773
+        },
+        "2026-12-04": {
+          "placed": 1041,
+          "filled": 386,
+          "cancelled": 655,
+          "fill_rate": 0.37079731027857826,
+          "round_trips": 193,
+          "net_pnl_bps": -102.49562366718881,
+          "avg_net_bps": -0.5310654076020146,
+          "markout_t1_bps": 0.7073969928853125,
+          "markout_t5_bps": 0.8087712590841272,
+          "markout_t10_bps": 0.8922804152003968,
+          "missed_t5_bps": 0.008969568304099824
+        },
+        "2026-12-08": {
+          "placed": 593,
+          "filled": 220,
+          "cancelled": 373,
+          "fill_rate": 0.37099494097807756,
+          "round_trips": 110,
+          "net_pnl_bps": -84.9200076842893,
+          "avg_net_bps": -0.7720000698571755,
+          "markout_t1_bps": 0.3869654969275639,
+          "markout_t5_bps": 0.36768855815828194,
+          "markout_t10_bps": 0.3744378509421305,
+          "missed_t5_bps": 0.006650458470246302
+        }
+      },
+      "pooled_bootstrap_2.19bps": {
+        "mean": -1.0007696213016286,
+        "ci95_low": -1.2710028310433414,
+        "ci95_high": -0.7067572876529062
+      }
+    },
+    "cancel_delay_2": {
+      "per_session": {
+        "2026-12-02": {
+          "placed": 1783,
+          "filled": 777,
+          "cancelled": 1005,
+          "fill_rate": 0.4357823892316321,
+          "round_trips": 388,
+          "net_pnl_bps": -535.9311535614415,
+          "avg_net_bps": -1.381265859694437,
+          "markout_t1_bps": 0.45435812177010615,
+          "markout_t5_bps": 0.474996190995929,
+          "markout_t10_bps": 0.49066783443104334,
+          "missed_t5_bps": 0.055405156001323126
+        },
+        "2026-12-04": {
+          "placed": 957,
+          "filled": 394,
+          "cancelled": 563,
+          "fill_rate": 0.4117032392894462,
+          "round_trips": 197,
+          "net_pnl_bps": -115.04209090384154,
+          "avg_net_bps": -0.5839700045880282,
+          "markout_t1_bps": 0.6558787307976098,
+          "markout_t5_bps": 0.719657501356265,
+          "markout_t10_bps": 0.800298809371305,
+          "missed_t5_bps": -0.015456636978432478
+        },
+        "2026-12-08": {
+          "placed": 555,
+          "filled": 236,
+          "cancelled": 319,
+          "fill_rate": 0.4252252252252252,
+          "round_trips": 118,
+          "net_pnl_bps": -94.07136425299538,
+          "avg_net_bps": -0.797214951296571,
+          "markout_t1_bps": 0.4064929480831217,
+          "markout_t5_bps": 0.39238321006713206,
+          "markout_t10_bps": 0.38382742890077876,
+          "missed_t5_bps": 0.0036308697182770894
+        }
+      },
+      "pooled_bootstrap_2.19bps": {
+        "mean": -1.0598074092720888,
+        "ci95_low": -1.336132909111366,
+        "ci95_high": -0.7956312926311123
+      }
+    }
+  },
+  "banknifty_zero_shot": {
+    "per_session": {
+      "2026-12-02": {
+        "ic_h5": 0.2162531071880288,
+        "gross_0bps": {
+          "placed": 1943,
+          "filled": 578,
+          "cancelled": 1365,
+          "fill_rate": 0.2974781266083376,
+          "round_trips": 289,
+          "net_pnl_bps": 701.9067311280439,
+          "avg_net_bps": 2.428743014283889,
+          "markout_t1_bps": 0.7521961893851916,
+          "markout_t5_bps": 0.8283036580974019,
+          "markout_t10_bps": 0.9773215158618025,
+          "missed_t5_bps": 0.002199892538255028
+        },
+        "prop_fo_2.19bps": {
+          "placed": 1943,
+          "filled": 578,
+          "cancelled": 1365,
+          "fill_rate": 0.2974781266083376,
+          "round_trips": 289,
+          "net_pnl_bps": 68.99673112804395,
+          "avg_net_bps": 0.23874301428388908,
+          "markout_t1_bps": 0.7521961893851916,
+          "markout_t5_bps": 0.8283036580974019,
+          "markout_t10_bps": 0.9773215158618025,
+          "missed_t5_bps": 0.002199892538255028
+        }
+      },
+      "2026-12-04": {
+        "ic_h5": 0.19211561792433335,
+        "gross_0bps": {
+          "placed": 1414,
+          "filled": 478,
+          "cancelled": 936,
+          "fill_rate": 0.33804809052333806,
+          "round_trips": 239,
+          "net_pnl_bps": 383.7951908306758,
+          "avg_net_bps": 1.6058376185383925,
+          "markout_t1_bps": 0.8430391234139688,
+          "markout_t5_bps": 1.0046852883874122,
+          "markout_t10_bps": 0.9412405314744328,
+          "missed_t5_bps": 0.09977904142548659
+        },
+        "prop_fo_2.19bps": {
+          "placed": 1414,
+          "filled": 478,
+          "cancelled": 936,
+          "fill_rate": 0.33804809052333806,
+          "round_trips": 239,
+          "net_pnl_bps": -139.6148091693242,
+          "avg_net_bps": -0.5841623814616075,
+          "markout_t1_bps": 0.8430391234139688,
+          "markout_t5_bps": 1.0046852883874122,
+          "markout_t10_bps": 0.9412405314744328,
+          "missed_t5_bps": 0.09977904142548659
+        }
+      },
+      "2026-12-08": {
+        "ic_h5": 0.14464570650244873,
+        "gross_0bps": {
+          "placed": 905,
+          "filled": 214,
+          "cancelled": 691,
+          "fill_rate": 0.23646408839779007,
+          "round_trips": 107,
+          "net_pnl_bps": 177.04376549866825,
+          "avg_net_bps": 1.6546146308286753,
+          "markout_t1_bps": 0.45345726191944397,
+          "markout_t5_bps": 0.325353004621203,
+          "markout_t10_bps": 0.3452358397788227,
+          "missed_t5_bps": -0.04362130593296222
+        },
+        "prop_fo_2.19bps": {
+          "placed": 905,
+          "filled": 214,
+          "cancelled": 691,
+          "fill_rate": 0.23646408839779007,
+          "round_trips": 107,
+          "net_pnl_bps": -57.28623450133176,
+          "avg_net_bps": -0.5353853691713248,
+          "markout_t1_bps": 0.45345726191944397,
+          "markout_t5_bps": 0.325353004621203,
+          "markout_t10_bps": 0.3452358397788227,
+          "missed_t5_bps": -0.04362130593296222
+        }
+      }
+    },
+    "pooled_bootstrap_2.19bps": {
+      "mean": -0.20142411424033388,
+      "ci95_low": -0.4843617786584616,
+      "ci95_high": 0.1717431426784213
+    }
+  }
+}
